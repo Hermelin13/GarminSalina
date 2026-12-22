@@ -1,0 +1,1301 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="1" lineNum="17" parent="globals/SalinaGlance" pc="268435457" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="2" lineNum="7" parent="globals/SalinaApp" pc="268435469" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="3" lineNum="18" parent="globals/SalinaGlance" pc="268435481" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="3" lineNum="18" parent="globals/SalinaGlance" pc="268435483" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="19" parent="globals/SalinaGlance" pc="268435496" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="20" parent="globals/SalinaGlance" pc="268435499" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="20" parent="globals/SalinaGlance" pc="268435515" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="21" parent="globals/SalinaGlance" pc="268435523" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="22" parent="globals/SalinaGlance" pc="268435540" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="23" parent="globals/SalinaGlance" pc="268435561" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="24" parent="globals/SalinaGlance" pc="268435578" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="25" parent="globals/SalinaGlance" pc="268435601" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="26" parent="globals/SalinaGlance" pc="268435608" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="27" parent="globals/SalinaGlance" pc="268435627" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="28" parent="globals/SalinaGlance" pc="268435648" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="29" parent="globals/SalinaGlance" pc="268435675" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="30" parent="globals/SalinaGlance" pc="268435702" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="31" parent="globals/SalinaGlance" pc="268435767" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="32" parent="globals/SalinaGlance" pc="268435816" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="4" lineNum="34" parent="globals/SalinaGlance" pc="268435823" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="5" lineNum="9" parent="globals/SalinaApp" pc="268435852" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="5" lineNum="10" parent="globals/SalinaApp" pc="268435855" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="5" lineNum="11" parent="globals/SalinaApp" pc="268435875" symbol="getInitialView"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="6" lineNum="8" parent="globals/SalinaApp" pc="268435908" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="6" lineNum="8" parent="globals/SalinaApp" pc="268435910" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="7" lineNum="13" parent="globals/SalinaApp" pc="268435923" symbol="getGlanceView"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaApp.mc" id="7" lineNum="13" parent="globals/SalinaApp" pc="268435925" symbol="getGlanceView"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="8" lineNum="484" parent="globals/SalinaMenuDelegate" pc="268435951" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="9" lineNum="527" parent="globals/SalinaRouteChoiceDelegate" pc="268435963" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="10" lineNum="502" parent="globals/SalinaFilterDelegate" pc="268435975" symbol="&lt;init&gt;"/>
+        <entry filename="c:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\gen\\006-B4024-00\\source\\Rez.mcgen" id="11" lineNum="630" parent="globals/Rez" pc="268435987" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="12" lineNum="514" parent="globals/SalinaFavoriteDelegate" pc="268436007" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="13" lineNum="475" parent="globals/SalinaDelegate" pc="268436019" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="11" parent="globals/SalinaView" pc="268436031" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="14" parent="globals/SalinaView" pc="268436042" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="15" parent="globals/SalinaView" pc="268436051" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="16" parent="globals/SalinaView" pc="268436060" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="17" parent="globals/SalinaView" pc="268436069" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="18" parent="globals/SalinaView" pc="268436078" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="21" parent="globals/SalinaView" pc="268436087" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="14" lineNum="22" parent="globals/SalinaView" pc="268436096" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="15" lineNum="535" parent="globals/SalinaSearchDelegate" pc="268436106" symbol="&lt;init&gt;"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="16" lineNum="486" parent="globals/SalinaMenuDelegate" pc="268436118" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="16" lineNum="486" parent="globals/SalinaMenuDelegate" pc="268436120" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="16" lineNum="486" parent="globals/SalinaMenuDelegate" pc="268436132" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="487" parent="globals/SalinaMenuDelegate" pc="268436142" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="488" parent="globals/SalinaMenuDelegate" pc="268436145" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="489" parent="globals/SalinaMenuDelegate" pc="268436154" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="489" parent="globals/SalinaMenuDelegate" pc="268436165" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="489" parent="globals/SalinaMenuDelegate" pc="268436177" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="490" parent="globals/SalinaMenuDelegate" pc="268436178" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="490" parent="globals/SalinaMenuDelegate" pc="268436189" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="490" parent="globals/SalinaMenuDelegate" pc="268436201" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="491" parent="globals/SalinaMenuDelegate" pc="268436202" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="491" parent="globals/SalinaMenuDelegate" pc="268436213" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="491" parent="globals/SalinaMenuDelegate" pc="268436277" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="492" parent="globals/SalinaMenuDelegate" pc="268436278" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="493" parent="globals/SalinaMenuDelegate" pc="268436292" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="493" parent="globals/SalinaMenuDelegate" pc="268436303" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="494" parent="globals/SalinaMenuDelegate" pc="268436316" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="494" parent="globals/SalinaMenuDelegate" pc="268436327" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="495" parent="globals/SalinaMenuDelegate" pc="268436340" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="495" parent="globals/SalinaMenuDelegate" pc="268436351" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="496" parent="globals/SalinaMenuDelegate" pc="268436364" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="496" parent="globals/SalinaMenuDelegate" pc="268436375" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="497" parent="globals/SalinaMenuDelegate" pc="268436388" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="498" parent="globals/SalinaMenuDelegate" pc="268436399" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="17" lineNum="498" parent="globals/SalinaMenuDelegate" pc="268436415" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="18" lineNum="530" parent="globals/SalinaRouteChoiceDelegate" pc="268436427" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="18" lineNum="530" parent="globals/SalinaRouteChoiceDelegate" pc="268436429" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="18" lineNum="530" parent="globals/SalinaRouteChoiceDelegate" pc="268436441" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="18" lineNum="530" parent="globals/SalinaRouteChoiceDelegate" pc="268436450" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="19" lineNum="531" parent="globals/SalinaRouteChoiceDelegate" pc="268436460" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="19" lineNum="532" parent="globals/SalinaRouteChoiceDelegate" pc="268436462" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="19" lineNum="532" parent="globals/SalinaRouteChoiceDelegate" pc="268436476" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="20" lineNum="512" parent="globals/SalinaFilterDelegate" pc="268436509" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="20" lineNum="512" parent="globals/SalinaFilterDelegate" pc="268436511" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="20" lineNum="512" parent="globals/SalinaFilterDelegate" pc="268436525" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="21" lineNum="504" parent="globals/SalinaFilterDelegate" pc="268436538" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="21" lineNum="504" parent="globals/SalinaFilterDelegate" pc="268436540" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="21" lineNum="504" parent="globals/SalinaFilterDelegate" pc="268436552" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="505" parent="globals/SalinaFilterDelegate" pc="268436562" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="506" parent="globals/SalinaFilterDelegate" pc="268436564" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="506" parent="globals/SalinaFilterDelegate" pc="268436580" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="506" parent="globals/SalinaFilterDelegate" pc="268436587" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="507" parent="globals/SalinaFilterDelegate" pc="268436588" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="508" parent="globals/SalinaFilterDelegate" pc="268436603" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="508" parent="globals/SalinaFilterDelegate" pc="268436636" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="22" lineNum="509" parent="globals/SalinaFilterDelegate" pc="268436648" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="23" lineNum="525" parent="globals/SalinaFavoriteDelegate" pc="268436660" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="23" lineNum="525" parent="globals/SalinaFavoriteDelegate" pc="268436662" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="23" lineNum="525" parent="globals/SalinaFavoriteDelegate" pc="268436676" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="24" lineNum="516" parent="globals/SalinaFavoriteDelegate" pc="268436689" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="24" lineNum="516" parent="globals/SalinaFavoriteDelegate" pc="268436691" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="24" lineNum="516" parent="globals/SalinaFavoriteDelegate" pc="268436703" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="517" parent="globals/SalinaFavoriteDelegate" pc="268436713" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="518" parent="globals/SalinaFavoriteDelegate" pc="268436716" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="519" parent="globals/SalinaFavoriteDelegate" pc="268436725" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="519" parent="globals/SalinaFavoriteDelegate" pc="268436736" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="519" parent="globals/SalinaFavoriteDelegate" pc="268436750" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="520" parent="globals/SalinaFavoriteDelegate" pc="268436763" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="520" parent="globals/SalinaFavoriteDelegate" pc="268436774" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="520" parent="globals/SalinaFavoriteDelegate" pc="268436788" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="521" parent="globals/SalinaFavoriteDelegate" pc="268436801" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="521" parent="globals/SalinaFavoriteDelegate" pc="268436812" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="522" parent="globals/SalinaFavoriteDelegate" pc="268436820" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="522" parent="globals/SalinaFavoriteDelegate" pc="268436846" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="523" parent="globals/SalinaFavoriteDelegate" pc="268436869" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="523" parent="globals/SalinaFavoriteDelegate" pc="268436884" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="25" lineNum="523" parent="globals/SalinaFavoriteDelegate" pc="268436900" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="26" lineNum="482" parent="globals/SalinaDelegate" pc="268436913" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="26" lineNum="482" parent="globals/SalinaDelegate" pc="268436915" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="26" lineNum="482" parent="globals/SalinaDelegate" pc="268436981" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="26" lineNum="482" parent="globals/SalinaDelegate" pc="268436993" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="26" lineNum="482" parent="globals/SalinaDelegate" pc="268436995" symbol="onBack"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="27" lineNum="480" parent="globals/SalinaDelegate" pc="268436997" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="27" lineNum="480" parent="globals/SalinaDelegate" pc="268436999" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="27" lineNum="480" parent="globals/SalinaDelegate" pc="268437015" symbol="onPreviousPage"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="28" lineNum="481" parent="globals/SalinaDelegate" pc="268437017" symbol="onMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="28" lineNum="481" parent="globals/SalinaDelegate" pc="268437019" symbol="onMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="28" lineNum="481" parent="globals/SalinaDelegate" pc="268437031" symbol="onMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="29" lineNum="477" parent="globals/SalinaDelegate" pc="268437033" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="29" lineNum="477" parent="globals/SalinaDelegate" pc="268437035" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="29" lineNum="477" parent="globals/SalinaDelegate" pc="268437047" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="30" lineNum="478" parent="globals/SalinaDelegate" pc="268437057" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="30" lineNum="478" parent="globals/SalinaDelegate" pc="268437059" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="30" lineNum="478" parent="globals/SalinaDelegate" pc="268437071" symbol="onSelect"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="31" lineNum="479" parent="globals/SalinaDelegate" pc="268437073" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="31" lineNum="479" parent="globals/SalinaDelegate" pc="268437075" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="31" lineNum="479" parent="globals/SalinaDelegate" pc="268437091" symbol="onNextPage"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="195" parent="globals/SalinaView" pc="268437093" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="196" parent="globals/SalinaView" pc="268437095" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="196" parent="globals/SalinaView" pc="268437136" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="197" parent="globals/SalinaView" pc="268437157" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="197" parent="globals/SalinaView" pc="268437198" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="198" parent="globals/SalinaView" pc="268437219" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="32" lineNum="198" parent="globals/SalinaView" pc="268437240" symbol="select"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="33" lineNum="308" parent="globals/SalinaView" pc="268437248" symbol="showRouteChoice"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="33" lineNum="309" parent="globals/SalinaView" pc="268437251" symbol="showRouteChoice"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="33" lineNum="310" parent="globals/SalinaView" pc="268437300" symbol="showRouteChoice"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="33" lineNum="311" parent="globals/SalinaView" pc="268437373" symbol="showRouteChoice"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="33" lineNum="312" parent="globals/SalinaView" pc="268437449" symbol="showRouteChoice"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="105" parent="globals/SalinaView" pc="268437488" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="106" parent="globals/SalinaView" pc="268437491" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="106" parent="globals/SalinaView" pc="268437500" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="107" parent="globals/SalinaView" pc="268437501" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="107" parent="globals/SalinaView" pc="268437511" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="108" parent="globals/SalinaView" pc="268437512" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="108" parent="globals/SalinaView" pc="268437520" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="109" parent="globals/SalinaView" pc="268437548" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="34" lineNum="109" parent="globals/SalinaView" pc="268437562" symbol="onPosition"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="200" parent="globals/SalinaView" pc="268437608" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437610" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437618" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437619" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437631" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437643" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437651" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437658" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="35" lineNum="201" parent="globals/SalinaView" pc="268437694" symbol="showFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="338" parent="globals/SalinaView" pc="268437706" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="339" parent="globals/SalinaView" pc="268437708" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="339" parent="globals/SalinaView" pc="268437714" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="340" parent="globals/SalinaView" pc="268437720" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="340" parent="globals/SalinaView" pc="268437729" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="340" parent="globals/SalinaView" pc="268437748" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="341" parent="globals/SalinaView" pc="268437751" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="341" parent="globals/SalinaView" pc="268437792" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="36" lineNum="342" parent="globals/SalinaView" pc="268437817" symbol="fit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="130" parent="globals/SalinaView" pc="268437826" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="131" parent="globals/SalinaView" pc="268437829" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="132" parent="globals/SalinaView" pc="268437837" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="132" parent="globals/SalinaView" pc="268437862" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="132" parent="globals/SalinaView" pc="268437888" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="132" parent="globals/SalinaView" pc="268437899" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="133" parent="globals/SalinaView" pc="268437900" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="134" parent="globals/SalinaView" pc="268437921" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="135" parent="globals/SalinaView" pc="268437931" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="135" parent="globals/SalinaView" pc="268437946" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="135" parent="globals/SalinaView" pc="268437955" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="135" parent="globals/SalinaView" pc="268437967" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="135" parent="globals/SalinaView" pc="268437975" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="135" parent="globals/SalinaView" pc="268437982" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="136" parent="globals/SalinaView" pc="268438018" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="137" parent="globals/SalinaView" pc="268438033" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="138" parent="globals/SalinaView" pc="268438054" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="139" parent="globals/SalinaView" pc="268438064" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="139" parent="globals/SalinaView" pc="268438079" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="139" parent="globals/SalinaView" pc="268438088" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="139" parent="globals/SalinaView" pc="268438100" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="139" parent="globals/SalinaView" pc="268438108" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="139" parent="globals/SalinaView" pc="268438115" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="140" parent="globals/SalinaView" pc="268438151" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="142" parent="globals/SalinaView" pc="268438166" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="143" parent="globals/SalinaView" pc="268438176" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="145" parent="globals/SalinaView" pc="268438203" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="146" parent="globals/SalinaView" pc="268438212" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="147" parent="globals/SalinaView" pc="268438229" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="148" parent="globals/SalinaView" pc="268438236" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="148" parent="globals/SalinaView" pc="268438299" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="150" parent="globals/SalinaView" pc="268438325" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="150" parent="globals/SalinaView" pc="268438340" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="151" parent="globals/SalinaView" pc="268438352" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="152" parent="globals/SalinaView" pc="268438360" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="152" parent="globals/SalinaView" pc="268438372" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="152" parent="globals/SalinaView" pc="268438378" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="153" parent="globals/SalinaView" pc="268438473" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="154" parent="globals/SalinaView" pc="268438494" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="37" lineNum="156" parent="globals/SalinaView" pc="268438506" symbol="onResponse"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="177" parent="globals/SalinaView" pc="268438518" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="178" parent="globals/SalinaView" pc="268438521" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="178" parent="globals/SalinaView" pc="268438539" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="179" parent="globals/SalinaView" pc="268438543" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="180" parent="globals/SalinaView" pc="268438563" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="181" parent="globals/SalinaView" pc="268438573" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="181" parent="globals/SalinaView" pc="268438647" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="38" lineNum="183" parent="globals/SalinaView" pc="268438669" symbol="displayRows"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="254" parent="globals/SalinaView" pc="268438672" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="255" parent="globals/SalinaView" pc="268438675" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="256" parent="globals/SalinaView" pc="268438698" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="257" parent="globals/SalinaView" pc="268438718" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="258" parent="globals/SalinaView" pc="268438728" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="258" parent="globals/SalinaView" pc="268438796" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="39" lineNum="260" parent="globals/SalinaView" pc="268438809" symbol="favoriteIndex"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="262" parent="globals/SalinaView" pc="268438812" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="263" parent="globals/SalinaView" pc="268438815" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="264" parent="globals/SalinaView" pc="268438829" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="264" parent="globals/SalinaView" pc="268438836" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="264" parent="globals/SalinaView" pc="268438858" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="265" parent="globals/SalinaView" pc="268438873" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="266" parent="globals/SalinaView" pc="268438890" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="267" parent="globals/SalinaView" pc="268438964" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="268" parent="globals/SalinaView" pc="268438979" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="269" parent="globals/SalinaView" pc="268438991" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="40" lineNum="269" parent="globals/SalinaView" pc="268438998" symbol="toggleRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="111" parent="globals/SalinaView" pc="268439010" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="112" parent="globals/SalinaView" pc="268439012" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="112" parent="globals/SalinaView" pc="268439020" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="113" parent="globals/SalinaView" pc="268439021" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="113" parent="globals/SalinaView" pc="268439039" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439040" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439055" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439070" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439079" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439087" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439099" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="114" parent="globals/SalinaView" pc="268439107" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="115" parent="globals/SalinaView" pc="268439114" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="41" lineNum="115" parent="globals/SalinaView" pc="268439159" symbol="chooseStop"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="315" parent="globals/SalinaView" pc="268439167" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="316" parent="globals/SalinaView" pc="268439170" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="316" parent="globals/SalinaView" pc="268439184" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="317" parent="globals/SalinaView" pc="268439185" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="317" parent="globals/SalinaView" pc="268439194" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="318" parent="globals/SalinaView" pc="268439209" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="319" parent="globals/SalinaView" pc="268439217" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="320" parent="globals/SalinaView" pc="268439266" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="322" parent="globals/SalinaView" pc="268439267" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="323" parent="globals/SalinaView" pc="268439275" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="324" parent="globals/SalinaView" pc="268439287" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="325" parent="globals/SalinaView" pc="268439328" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="325" parent="globals/SalinaView" pc="268439338" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="327" parent="globals/SalinaView" pc="268439348" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="327" parent="globals/SalinaView" pc="268439361" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="327" parent="globals/SalinaView" pc="268439368" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="327" parent="globals/SalinaView" pc="268439378" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="328" parent="globals/SalinaView" pc="268439381" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="329" parent="globals/SalinaView" pc="268439388" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="330" parent="globals/SalinaView" pc="268439399" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="331" parent="globals/SalinaView" pc="268439414" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="332" parent="globals/SalinaView" pc="268439417" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="332" parent="globals/SalinaView" pc="268439426" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="332" parent="globals/SalinaView" pc="268439441" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="332" parent="globals/SalinaView" pc="268439449" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="334" parent="globals/SalinaView" pc="268439453" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="335" parent="globals/SalinaView" pc="268439483" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="42" lineNum="336" parent="globals/SalinaView" pc="268439509" symbol="marquee"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="72" parent="globals/SalinaView" pc="268439518" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="73" parent="globals/SalinaView" pc="268439521" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="74" parent="globals/SalinaView" pc="268439539" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="75" parent="globals/SalinaView" pc="268439550" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="76" parent="globals/SalinaView" pc="268439559" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="76" parent="globals/SalinaView" pc="268439581" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="76" parent="globals/SalinaView" pc="268439609" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="76" parent="globals/SalinaView" pc="268439617" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="77" parent="globals/SalinaView" pc="268439629" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="77" parent="globals/SalinaView" pc="268439691" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="78" parent="globals/SalinaView" pc="268439698" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="79" parent="globals/SalinaView" pc="268439710" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="43" lineNum="79" parent="globals/SalinaView" pc="268439718" symbol="tick"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="237" parent="globals/SalinaView" pc="268439730" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="238" parent="globals/SalinaView" pc="268439733" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="239" parent="globals/SalinaView" pc="268439741" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="239" parent="globals/SalinaView" pc="268439745" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="240" parent="globals/SalinaView" pc="268439754" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="241" parent="globals/SalinaView" pc="268439770" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="241" parent="globals/SalinaView" pc="268439777" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="242" parent="globals/SalinaView" pc="268439823" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="243" parent="globals/SalinaView" pc="268439838" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="244" parent="globals/SalinaView" pc="268439844" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="247" parent="globals/SalinaView" pc="268439915" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="247" parent="globals/SalinaView" pc="268439927" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="247" parent="globals/SalinaView" pc="268439935" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="247" parent="globals/SalinaView" pc="268439942" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="44" lineNum="248" parent="globals/SalinaView" pc="268439978" symbol="routesFromBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="45" lineNum="229" parent="globals/SalinaView" pc="268439990" symbol="applyFilters"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="45" lineNum="230" parent="globals/SalinaView" pc="268439992" symbol="applyFilters"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="45" lineNum="230" parent="globals/SalinaView" pc="268440000" symbol="applyFilters"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="45" lineNum="230" parent="globals/SalinaView" pc="268440007" symbol="applyFilters"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="45" lineNum="231" parent="globals/SalinaView" pc="268440015" symbol="applyFilters"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="45" lineNum="231" parent="globals/SalinaView" pc="268440036" symbol="applyFilters"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="46" lineNum="170" parent="globals/SalinaView" pc="268440044" symbol="isFavoriteRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="46" lineNum="171" parent="globals/SalinaView" pc="268440047" symbol="isFavoriteRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="46" lineNum="172" parent="globals/SalinaView" pc="268440067" symbol="isFavoriteRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="46" lineNum="173" parent="globals/SalinaView" pc="268440077" symbol="isFavoriteRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="46" lineNum="173" parent="globals/SalinaView" pc="268440175" symbol="isFavoriteRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="46" lineNum="175" parent="globals/SalinaView" pc="268440187" symbol="isFavoriteRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="81" parent="globals/SalinaView" pc="268440189" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="82" parent="globals/SalinaView" pc="268440192" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="82" parent="globals/SalinaView" pc="268440200" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="83" parent="globals/SalinaView" pc="268440201" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="83" parent="globals/SalinaView" pc="268440211" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="83" parent="globals/SalinaView" pc="268440223" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="83" parent="globals/SalinaView" pc="268440234" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="84" parent="globals/SalinaView" pc="268440235" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="84" parent="globals/SalinaView" pc="268440243" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="84" parent="globals/SalinaView" pc="268440252" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="84" parent="globals/SalinaView" pc="268440275" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="86" parent="globals/SalinaView" pc="268440287" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="87" parent="globals/SalinaView" pc="268440346" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="87" parent="globals/SalinaView" pc="268440350" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="87" parent="globals/SalinaView" pc="268440358" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="47" lineNum="88" parent="globals/SalinaView" pc="268440375" symbol="request"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="97" parent="globals/SalinaView" pc="268440387" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="98" parent="globals/SalinaView" pc="268440390" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="98" parent="globals/SalinaView" pc="268440406" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="99" parent="globals/SalinaView" pc="268440407" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="99" parent="globals/SalinaView" pc="268440417" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="99" parent="globals/SalinaView" pc="268440429" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="99" parent="globals/SalinaView" pc="268440440" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="100" parent="globals/SalinaView" pc="268440441" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="100" parent="globals/SalinaView" pc="268440449" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="100" parent="globals/SalinaView" pc="268440472" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="101" parent="globals/SalinaView" pc="268440484" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="102" parent="globals/SalinaView" pc="268440514" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="102" parent="globals/SalinaView" pc="268440518" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="102" parent="globals/SalinaView" pc="268440526" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="48" lineNum="103" parent="globals/SalinaView" pc="268440543" symbol="locate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="49" lineNum="158" parent="globals/SalinaView" pc="268440555" symbol="sourceLabel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="49" lineNum="159" parent="globals/SalinaView" pc="268440557" symbol="sourceLabel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="49" lineNum="159" parent="globals/SalinaView" pc="268440581" symbol="sourceLabel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="49" lineNum="160" parent="globals/SalinaView" pc="268440587" symbol="sourceLabel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="49" lineNum="160" parent="globals/SalinaView" pc="268440611" symbol="sourceLabel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="49" lineNum="161" parent="globals/SalinaView" pc="268440617" symbol="sourceLabel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="203" parent="globals/SalinaView" pc="268440623" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="204" parent="globals/SalinaView" pc="268440626" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="204" parent="globals/SalinaView" pc="268440635" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="205" parent="globals/SalinaView" pc="268440637" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="205" parent="globals/SalinaView" pc="268440657" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="205" parent="globals/SalinaView" pc="268440687" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="50" lineNum="206" parent="globals/SalinaView" pc="268440699" symbol="stopIsFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="51" lineNum="217" parent="globals/SalinaView" pc="268440701" symbol="saveRouteSettings"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="51" lineNum="218" parent="globals/SalinaView" pc="268440703" symbol="saveRouteSettings"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="51" lineNum="219" parent="globals/SalinaView" pc="268440726" symbol="saveRouteSettings"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="51" lineNum="220" parent="globals/SalinaView" pc="268440749" symbol="saveRouteSettings"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="51" lineNum="221" parent="globals/SalinaView" pc="268440772" symbol="saveRouteSettings"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="295" parent="globals/SalinaView" pc="268440791" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="296" parent="globals/SalinaView" pc="268440794" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="297" parent="globals/SalinaView" pc="268440834" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="298" parent="globals/SalinaView" pc="268440879" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="299" parent="globals/SalinaView" pc="268440945" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="300" parent="globals/SalinaView" pc="268440994" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="301" parent="globals/SalinaView" pc="268441014" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="302" parent="globals/SalinaView" pc="268441024" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="303" parent="globals/SalinaView" pc="268441081" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="305" parent="globals/SalinaView" pc="268441134" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="52" lineNum="306" parent="globals/SalinaView" pc="268441179" symbol="showFavoriteRoutesMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="208" parent="globals/SalinaView" pc="268441215" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="209" parent="globals/SalinaView" pc="268441218" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="209" parent="globals/SalinaView" pc="268441227" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="210" parent="globals/SalinaView" pc="268441228" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="211" parent="globals/SalinaView" pc="268441248" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="211" parent="globals/SalinaView" pc="268441278" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="211" parent="globals/SalinaView" pc="268441300" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="211" parent="globals/SalinaView" pc="268441323" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="211" parent="globals/SalinaView" pc="268441335" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="211" parent="globals/SalinaView" pc="268441346" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="213" parent="globals/SalinaView" pc="268441357" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="213" parent="globals/SalinaView" pc="268441374" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="213" parent="globals/SalinaView" pc="268441415" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="213" parent="globals/SalinaView" pc="268441438" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="214" parent="globals/SalinaView" pc="268441453" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="53" lineNum="215" parent="globals/SalinaView" pc="268441465" symbol="toggleFavorite"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="233" parent="globals/SalinaView" pc="268441477" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441479" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441488" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441500" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441508" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441520" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441527" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="234" parent="globals/SalinaView" pc="268441538" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="235" parent="globals/SalinaView" pc="268441539" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="235" parent="globals/SalinaView" pc="268441551" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="235" parent="globals/SalinaView" pc="268441563" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="54" lineNum="235" parent="globals/SalinaView" pc="268441570" symbol="returnBoard"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="63" parent="globals/SalinaView" pc="268441582" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="64" parent="globals/SalinaView" pc="268441584" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="64" parent="globals/SalinaView" pc="268441592" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="64" parent="globals/SalinaView" pc="268441601" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="64" parent="globals/SalinaView" pc="268441613" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="65" parent="globals/SalinaView" pc="268441621" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="65" parent="globals/SalinaView" pc="268441629" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="65" parent="globals/SalinaView" pc="268441657" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="55" lineNum="65" parent="globals/SalinaView" pc="268441665" symbol="onHide"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="56" lineNum="93" parent="globals/SalinaView" pc="268441678" symbol="searchStops"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="56" lineNum="94" parent="globals/SalinaView" pc="268441680" symbol="searchStops"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="56" lineNum="94" parent="globals/SalinaView" pc="268441709" symbol="searchStops"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="56" lineNum="95" parent="globals/SalinaView" pc="268441710" symbol="searchStops"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="57" lineNum="228" parent="globals/SalinaView" pc="268441743" symbol="setOnlyFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="57" lineNum="228" parent="globals/SalinaView" pc="268441745" symbol="setOnlyFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="57" lineNum="228" parent="globals/SalinaView" pc="268441754" symbol="setOnlyFavorites"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="185" parent="globals/SalinaView" pc="268441762" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="186" parent="globals/SalinaView" pc="268441765" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="188" parent="globals/SalinaView" pc="268441849" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="189" parent="globals/SalinaView" pc="268441870" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="190" parent="globals/SalinaView" pc="268441900" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="191" parent="globals/SalinaView" pc="268441915" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="191" parent="globals/SalinaView" pc="268441925" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="192" parent="globals/SalinaView" pc="268441933" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="192" parent="globals/SalinaView" pc="268441944" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="193" parent="globals/SalinaView" pc="268441967" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="58" lineNum="193" parent="globals/SalinaView" pc="268441974" symbol="move"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="59" lineNum="271" parent="globals/SalinaView" pc="268441986" symbol="removeRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="59" lineNum="272" parent="globals/SalinaView" pc="268441988" symbol="removeRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="59" lineNum="272" parent="globals/SalinaView" pc="268442012" symbol="removeRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="59" lineNum="272" parent="globals/SalinaView" pc="268442034" symbol="removeRoute"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="41" parent="globals/SalinaView" pc="268442042" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="42" parent="globals/SalinaView" pc="268442045" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="43" parent="globals/SalinaView" pc="268442053" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="44" parent="globals/SalinaView" pc="268442062" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="45" parent="globals/SalinaView" pc="268442070" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="45" parent="globals/SalinaView" pc="268442089" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="45" parent="globals/SalinaView" pc="268442104" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="46" parent="globals/SalinaView" pc="268442113" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="47" parent="globals/SalinaView" pc="268442132" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="47" parent="globals/SalinaView" pc="268442147" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="48" parent="globals/SalinaView" pc="268442156" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="49" parent="globals/SalinaView" pc="268442175" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="49" parent="globals/SalinaView" pc="268442206" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="50" parent="globals/SalinaView" pc="268442215" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="51" parent="globals/SalinaView" pc="268442234" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="51" parent="globals/SalinaView" pc="268442249" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="52" parent="globals/SalinaView" pc="268442258" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="53" parent="globals/SalinaView" pc="268442277" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="54" parent="globals/SalinaView" pc="268442296" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="54" parent="globals/SalinaView" pc="268442311" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="55" parent="globals/SalinaView" pc="268442320" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="55" parent="globals/SalinaView" pc="268442383" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="56" parent="globals/SalinaView" pc="268442421" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="56" parent="globals/SalinaView" pc="268442431" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="57" parent="globals/SalinaView" pc="268442446" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="57" parent="globals/SalinaView" pc="268442461" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="58" parent="globals/SalinaView" pc="268442475" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="60" parent="globals/SalinaView" pc="268442482" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="61" parent="globals/SalinaView" pc="268442489" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="60" lineNum="61" parent="globals/SalinaView" pc="268442518" symbol="onShow"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="223" parent="globals/SalinaView" pc="268442549" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="224" parent="globals/SalinaView" pc="268442552" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="225" parent="globals/SalinaView" pc="268442579" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="225" parent="globals/SalinaView" pc="268442586" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="226" parent="globals/SalinaView" pc="268442588" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="226" parent="globals/SalinaView" pc="268442597" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="61" lineNum="226" parent="globals/SalinaView" pc="268442604" symbol="setTransport"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="117" parent="globals/SalinaView" pc="268442606" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="118" parent="globals/SalinaView" pc="268442609" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="118" parent="globals/SalinaView" pc="268442625" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="119" parent="globals/SalinaView" pc="268442626" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="119" parent="globals/SalinaView" pc="268442635" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="119" parent="globals/SalinaView" pc="268442642" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="120" parent="globals/SalinaView" pc="268442643" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="121" parent="globals/SalinaView" pc="268442672" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="122" parent="globals/SalinaView" pc="268442680" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="123" parent="globals/SalinaView" pc="268442693" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="124" parent="globals/SalinaView" pc="268442724" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="125" parent="globals/SalinaView" pc="268442734" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="62" lineNum="128" parent="globals/SalinaView" pc="268442804" symbol="refresh"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="286" parent="globals/SalinaView" pc="268442826" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="287" parent="globals/SalinaView" pc="268442829" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="288" parent="globals/SalinaView" pc="268442869" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="289" parent="globals/SalinaView" pc="268442920" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="290" parent="globals/SalinaView" pc="268442971" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="291" parent="globals/SalinaView" pc="268443022" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="292" parent="globals/SalinaView" pc="268443073" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="63" lineNum="293" parent="globals/SalinaView" pc="268443118" symbol="showTransportMenu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="274" parent="globals/SalinaView" pc="268443154" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="275" parent="globals/SalinaView" pc="268443157" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="276" parent="globals/SalinaView" pc="268443197" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="277" parent="globals/SalinaView" pc="268443242" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="278" parent="globals/SalinaView" pc="268443287" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="279" parent="globals/SalinaView" pc="268443354" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="280" parent="globals/SalinaView" pc="268443420" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="281" parent="globals/SalinaView" pc="268443465" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="282" parent="globals/SalinaView" pc="268443532" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="283" parent="globals/SalinaView" pc="268443577" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="64" lineNum="284" parent="globals/SalinaView" pc="268443626" symbol="menu"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="65" lineNum="67" parent="globals/SalinaView" pc="268443663" symbol="hasUrl"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="65" lineNum="69" parent="globals/SalinaView" pc="268443665" symbol="hasUrl"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="66" lineNum="344" parent="globals/SalinaView" pc="268443739" symbol="txt"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="66" lineNum="344" parent="globals/SalinaView" pc="268443741" symbol="txt"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="66" lineNum="344" parent="globals/SalinaView" pc="268443755" symbol="txt"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="67" lineNum="90" parent="globals/SalinaView" pc="268443776" symbol="searchDefault"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="67" lineNum="91" parent="globals/SalinaView" pc="268443778" symbol="searchDefault"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="68" lineNum="250" parent="globals/SalinaView" pc="268443805" symbol="loadRoutes"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="68" lineNum="251" parent="globals/SalinaView" pc="268443807" symbol="loadRoutes"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="68" lineNum="251" parent="globals/SalinaView" pc="268443816" symbol="loadRoutes"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="68" lineNum="251" parent="globals/SalinaView" pc="268443828" symbol="loadRoutes"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="68" lineNum="251" parent="globals/SalinaView" pc="268443839" symbol="loadRoutes"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="68" lineNum="252" parent="globals/SalinaView" pc="268443840" symbol="loadRoutes"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="69" lineNum="40" parent="globals/SalinaView" pc="268443876" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="69" lineNum="40" parent="globals/SalinaView" pc="268443878" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="163" parent="globals/SalinaView" pc="268443891" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="164" parent="globals/SalinaView" pc="268443893" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="164" parent="globals/SalinaView" pc="268443918" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="165" parent="globals/SalinaView" pc="268443921" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="165" parent="globals/SalinaView" pc="268443946" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="166" parent="globals/SalinaView" pc="268443949" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="166" parent="globals/SalinaView" pc="268443975" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="167" parent="globals/SalinaView" pc="268443978" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="167" parent="globals/SalinaView" pc="268444004" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="70" lineNum="168" parent="globals/SalinaView" pc="268444007" symbol="transportBit"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="345" parent="globals/SalinaView" pc="268444010" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="346" parent="globals/SalinaView" pc="268444013" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="347" parent="globals/SalinaView" pc="268444022" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="348" parent="globals/SalinaView" pc="268444031" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="349" parent="globals/SalinaView" pc="268444038" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="350" parent="globals/SalinaView" pc="268444056" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="351" parent="globals/SalinaView" pc="268444064" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="351" parent="globals/SalinaView" pc="268444076" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="352" parent="globals/SalinaView" pc="268444084" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="353" parent="globals/SalinaView" pc="268444091" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="354" parent="globals/SalinaView" pc="268444098" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="355" parent="globals/SalinaView" pc="268444105" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="356" parent="globals/SalinaView" pc="268444109" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="357" parent="globals/SalinaView" pc="268444113" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="361" parent="globals/SalinaView" pc="268444116" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="362" parent="globals/SalinaView" pc="268444119" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="363" parent="globals/SalinaView" pc="268444123" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="364" parent="globals/SalinaView" pc="268444136" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="365" parent="globals/SalinaView" pc="268444149" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="366" parent="globals/SalinaView" pc="268444153" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="367" parent="globals/SalinaView" pc="268444163" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="368" parent="globals/SalinaView" pc="268444173" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="369" parent="globals/SalinaView" pc="268444180" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="370" parent="globals/SalinaView" pc="268444251" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="371" parent="globals/SalinaView" pc="268444291" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="372" parent="globals/SalinaView" pc="268444373" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="373" parent="globals/SalinaView" pc="268444405" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="374" parent="globals/SalinaView" pc="268444421" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="376" parent="globals/SalinaView" pc="268444448" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="377" parent="globals/SalinaView" pc="268444451" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="378" parent="globals/SalinaView" pc="268444455" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="379" parent="globals/SalinaView" pc="268444459" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="380" parent="globals/SalinaView" pc="268444463" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="381" parent="globals/SalinaView" pc="268444505" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="382" parent="globals/SalinaView" pc="268444541" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="383" parent="globals/SalinaView" pc="268444548" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="384" parent="globals/SalinaView" pc="268444561" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="384" parent="globals/SalinaView" pc="268444569" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="385" parent="globals/SalinaView" pc="268444573" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="385" parent="globals/SalinaView" pc="268444581" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="386" parent="globals/SalinaView" pc="268444585" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="386" parent="globals/SalinaView" pc="268444601" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="387" parent="globals/SalinaView" pc="268444634" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="388" parent="globals/SalinaView" pc="268444647" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="389" parent="globals/SalinaView" pc="268444657" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="390" parent="globals/SalinaView" pc="268444675" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="391" parent="globals/SalinaView" pc="268444706" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="391" parent="globals/SalinaView" pc="268444713" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="392" parent="globals/SalinaView" pc="268444748" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="393" parent="globals/SalinaView" pc="268444832" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="394" parent="globals/SalinaView" pc="268444843" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="395" parent="globals/SalinaView" pc="268444859" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="397" parent="globals/SalinaView" pc="268444885" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="398" parent="globals/SalinaView" pc="268444915" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="399" parent="globals/SalinaView" pc="268444943" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="400" parent="globals/SalinaView" pc="268444953" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="400" parent="globals/SalinaView" pc="268444964" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="401" parent="globals/SalinaView" pc="268444999" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="402" parent="globals/SalinaView" pc="268445039" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="402" parent="globals/SalinaView" pc="268445045" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="403" parent="globals/SalinaView" pc="268445074" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="405" parent="globals/SalinaView" pc="268445091" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="405" parent="globals/SalinaView" pc="268445103" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="407" parent="globals/SalinaView" pc="268445161" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="408" parent="globals/SalinaView" pc="268445169" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="409" parent="globals/SalinaView" pc="268445179" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="409" parent="globals/SalinaView" pc="268445187" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="410" parent="globals/SalinaView" pc="268445191" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="411" parent="globals/SalinaView" pc="268445209" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="411" parent="globals/SalinaView" pc="268445220" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="412" parent="globals/SalinaView" pc="268445229" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="412" parent="globals/SalinaView" pc="268445240" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="413" parent="globals/SalinaView" pc="268445249" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="414" parent="globals/SalinaView" pc="268445265" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="414" parent="globals/SalinaView" pc="268445281" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="415" parent="globals/SalinaView" pc="268445314" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="416" parent="globals/SalinaView" pc="268445333" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="417" parent="globals/SalinaView" pc="268445346" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="418" parent="globals/SalinaView" pc="268445370" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="419" parent="globals/SalinaView" pc="268445404" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="420" parent="globals/SalinaView" pc="268445411" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="421" parent="globals/SalinaView" pc="268445430" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="422" parent="globals/SalinaView" pc="268445436" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="422" parent="globals/SalinaView" pc="268445464" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="423" parent="globals/SalinaView" pc="268445471" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="423" parent="globals/SalinaView" pc="268445500" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="424" parent="globals/SalinaView" pc="268445509" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="424" parent="globals/SalinaView" pc="268445523" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="425" parent="globals/SalinaView" pc="268445529" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="426" parent="globals/SalinaView" pc="268445533" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="427" parent="globals/SalinaView" pc="268445537" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="428" parent="globals/SalinaView" pc="268445544" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="429" parent="globals/SalinaView" pc="268445560" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="430" parent="globals/SalinaView" pc="268445574" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="431" parent="globals/SalinaView" pc="268445594" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="433" parent="globals/SalinaView" pc="268445649" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="434" parent="globals/SalinaView" pc="268445661" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="435" parent="globals/SalinaView" pc="268445736" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="436" parent="globals/SalinaView" pc="268445806" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="436" parent="globals/SalinaView" pc="268445838" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="437" parent="globals/SalinaView" pc="268445875" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="437" parent="globals/SalinaView" pc="268445912" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="438" parent="globals/SalinaView" pc="268445931" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="439" parent="globals/SalinaView" pc="268445961" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="440" parent="globals/SalinaView" pc="268445976" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="441" parent="globals/SalinaView" pc="268445983" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="442" parent="globals/SalinaView" pc="268445987" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="443" parent="globals/SalinaView" pc="268446000" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="445" parent="globals/SalinaView" pc="268446019" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="446" parent="globals/SalinaView" pc="268446066" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="447" parent="globals/SalinaView" pc="268446113" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="448" parent="globals/SalinaView" pc="268446151" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="449" parent="globals/SalinaView" pc="268446186" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="450" parent="globals/SalinaView" pc="268446219" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="451" parent="globals/SalinaView" pc="268446235" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="453" parent="globals/SalinaView" pc="268446268" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="455" parent="globals/SalinaView" pc="268446285" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="456" parent="globals/SalinaView" pc="268446297" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="457" parent="globals/SalinaView" pc="268446353" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="461" parent="globals/SalinaView" pc="268446393" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="462" parent="globals/SalinaView" pc="268446400" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="463" parent="globals/SalinaView" pc="268446417" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="463" parent="globals/SalinaView" pc="268446459" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="464" parent="globals/SalinaView" pc="268446469" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="464" parent="globals/SalinaView" pc="268446479" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="465" parent="globals/SalinaView" pc="268446532" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="467" parent="globals/SalinaView" pc="268446539" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="468" parent="globals/SalinaView" pc="268446547" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="469" parent="globals/SalinaView" pc="268446576" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="469" parent="globals/SalinaView" pc="268446601" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="71" lineNum="471" parent="globals/SalinaView" pc="268446608" symbol="onUpdate"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="72" lineNum="314" parent="globals/SalinaView" pc="268446649" symbol="resetScroll"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="72" lineNum="314" parent="globals/SalinaView" pc="268446651" symbol="resetScroll"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="72" lineNum="314" parent="globals/SalinaView" pc="268446660" symbol="resetScroll"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="72" lineNum="314" parent="globals/SalinaView" pc="268446669" symbol="resetScroll"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="73" lineNum="538" parent="globals/SalinaSearchDelegate" pc="268446678" symbol="onTextEntered"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="73" lineNum="538" parent="globals/SalinaSearchDelegate" pc="268446680" symbol="onTextEntered"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="73" lineNum="538" parent="globals/SalinaSearchDelegate" pc="268446696" symbol="onTextEntered"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="74" lineNum="539" parent="globals/SalinaSearchDelegate" pc="268446698" symbol="onCancel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="74" lineNum="539" parent="globals/SalinaSearchDelegate" pc="268446700" symbol="onCancel"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="75" lineNum="537" parent="globals/SalinaSearchDelegate" pc="268446702" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="75" lineNum="537" parent="globals/SalinaSearchDelegate" pc="268446704" symbol="initialize"/>
+        <entry filename="C:\\Users\\adasd\\Documents\\GitHub\\GarminSalina\\garmin\\source\\SalinaView.mc" id="75" lineNum="537" parent="globals/SalinaSearchDelegate" pc="268446716" symbol="initialize"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry field="true" id="65" symbol="stopName"/>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry id="37" method="true" symbol="menu"/>
+        <entry id="29" method="true" symbol="hasUrl"/>
+        <entry field="true" id="63" symbol="stopId"/>
+        <entry id="79" symbol="types"/>
+        <entry field="true" id="26" symbol="fetched"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry id="85" symbol="about"/>
+        <entry id="30" method="true" symbol="isFavoriteRoute"/>
+        <entry field="true" id="76" symbol="ApiTitle"/>
+        <entry field="true" id="78" symbol="StopTitle"/>
+        <entry id="87" symbol="done"/>
+        <entry field="true" id="69" symbol="timer"/>
+        <entry id="57" method="true" symbol="showFavoriteRoutesMenu"/>
+        <entry id="60" method="true" symbol="showTransportMenu"/>
+        <entry id="56" method="true" symbol="setTransport"/>
+        <entry id="53" method="true" symbol="searchStops"/>
+        <entry id="39" method="true" symbol="onPosition"/>
+        <entry id="34" method="true" symbol="locate"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry field="true" id="40" symbol="onlyFavorites"/>
+        <entry id="8389108" method="true" symbol="onResponse"/>
+        <entry id="74" method="true" symbol="txt"/>
+        <entry id="54" method="true" symbol="select"/>
+        <entry id="7" object="true" symbol="SalinaFavoriteDelegate"/>
+        <entry id="82" symbol="near"/>
+        <entry id="8" object="true" symbol="SalinaFilterDelegate"/>
+        <entry id="13" object="true" symbol="SalinaView"/>
+        <entry field="true" id="77" symbol="AppName"/>
+        <entry id="52" method="true" symbol="searchDefault"/>
+        <entry id="48" method="true" symbol="routesFromBoard"/>
+        <entry id="4" module="true" symbol="globals/Rez/Strings"/>
+        <entry field="true" id="8391829" symbol="visible"/>
+        <entry id="8389080" method="true" symbol="onMenu"/>
+        <entry field="true" id="68" symbol="tickSecond"/>
+        <entry id="84" symbol="toggle"/>
+        <entry id="8388942" method="true" symbol="add"/>
+        <entry field="true" id="25" symbol="favorites"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="80" symbol="routes"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="2" module="true" symbol="globals/Rez"/>
+        <entry id="64" method="true" symbol="stopIsFavorite"/>
+        <entry id="22" method="true" symbol="displayRows"/>
+        <entry id="72" method="true" symbol="transportBit"/>
+        <entry field="true" id="24" symbol="favoriteRoutes"/>
+        <entry field="true" id="15" symbol="route"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="32" symbol="lastTry"/>
+        <entry id="71" method="true" symbol="toggleRoute"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="8389079" method="true" symbol="onPreviousPage"/>
+        <entry id="38" method="true" symbol="move"/>
+        <entry id="36" method="true" symbol="marquee"/>
+        <entry id="20" method="true" symbol="chooseStop"/>
+        <entry field="true" id="47" symbol="routeChoices"/>
+        <entry id="49" method="true" symbol="saveRouteSettings"/>
+        <entry id="6" object="true" symbol="SalinaDelegate"/>
+        <entry id="27" method="true" symbol="fit"/>
+        <entry id="67" method="true" symbol="tick"/>
+        <entry field="true" id="8390041" method="true" symbol="mode"/>
+        <entry id="88" symbol="fromBoard"/>
+        <entry id="23" method="true" symbol="favoriteIndex"/>
+        <entry id="10" object="true" symbol="SalinaMenuDelegate"/>
+        <entry id="44" method="true" symbol="request"/>
+        <entry id="8388637" module="true" symbol="Communications"/>
+        <entry id="33" method="true" symbol="loadRoutes"/>
+        <entry id="3" module="true" symbol="globals/Rez/Drawables"/>
+        <entry id="81" symbol="search"/>
+        <entry id="83" symbol="favs"/>
+        <entry id="8389844" symbol="responseType"/>
+        <entry id="16" method="true" symbol="applyFilters"/>
+        <entry id="86" symbol="whole"/>
+        <entry field="true" id="28" symbol="gpsStart"/>
+        <entry field="true" id="73" symbol="transportMask"/>
+        <entry field="true" id="43" symbol="reqKind"/>
+        <entry id="8388786" method="true" symbol="method"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry id="8389540" method="true" symbol="onTextEntered"/>
+        <entry id="58" method="true" symbol="showFavorites"/>
+        <entry field="true" id="31" symbol="items"/>
+        <entry field="true" id="62" symbol="started"/>
+        <entry id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="8389020" method="true" symbol="animate"/>
+        <entry id="42" method="true" symbol="removeRoute"/>
+        <entry field="true" id="8391812" symbol="message"/>
+        <entry field="true" id="75" symbol="LauncherIcon"/>
+        <entry field="true" id="21" symbol="cursor"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="8389123" method="true" symbol="onShow"/>
+        <entry id="59" method="true" symbol="showRouteChoice"/>
+        <entry field="true" id="66" symbol="stops"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry id="70" method="true" symbol="toggleFavorite"/>
+        <entry id="5" object="true" symbol="SalinaApp"/>
+        <entry id="55" method="true" symbol="setOnlyFavorites"/>
+        <entry id="41" method="true" symbol="refresh"/>
+        <entry field="true" id="50" symbol="scrollStarts"/>
+        <entry field="true" id="14" symbol="view"/>
+        <entry field="true" id="51" symbol="scrollTexts"/>
+        <entry id="8389541" method="true" symbol="onCancel"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry field="true" id="19" symbol="busy"/>
+        <entry id="61" method="true" symbol="sourceLabel"/>
+        <entry id="9" object="true" symbol="SalinaGlance"/>
+        <entry id="46" method="true" symbol="returnBoard"/>
+        <entry field="true" id="17" symbol="baseUrl"/>
+        <entry field="true" id="18" symbol="boardPageSize"/>
+        <entry id="8388646" module="true" object="true" symbol="Timer"/>
+        <entry id="12" object="true" symbol="SalinaSearchDelegate"/>
+        <entry id="8388642" module="true" symbol="Position"/>
+        <entry id="89" symbol="only"/>
+        <entry id="45" method="true" symbol="resetScroll"/>
+        <entry id="8391457" method="true" symbol="getGlanceView"/>
+        <entry id="8389125" method="true" symbol="onHide"/>
+        <entry id="8392203" symbol="direction"/>
+        <entry id="11" object="true" symbol="SalinaRouteChoiceDelegate"/>
+        <entry id="8389078" method="true" symbol="onNextPage"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8389642" symbol="title"/>
+        <entry field="true" id="35" symbol="locating"/>
+    </symbolTable>
+    <localVars>
+        <entry arg="true" endPc="268435851" name="dc" stackId="1" startPc="268435496"/>
+        <entry endPc="268435850" name="label" stackId="2" startPc="268435499"/>
+        <entry endPc="268435850" name="saved" stackId="3" startPc="268435499"/>
+        <entry endPc="268435822" name="age" stackId="4" startPc="268435648"/>
+        <entry endPc="268435822" name="dep" stackId="5" startPc="268435648"/>
+        <entry endPc="268435907" name="view" stackId="1" startPc="268435855"/>
+        <entry arg="true" endPc="268436141" name="v" stackId="1" startPc="268436118"/>
+        <entry arg="true" endPc="268436426" name="item" stackId="1" startPc="268436142"/>
+        <entry endPc="268436425" name="id" stackId="2" startPc="268436145"/>
+        <entry arg="true" endPc="268436459" name="v" stackId="1" startPc="268436427"/>
+        <entry arg="true" endPc="268436459" name="d" stackId="2" startPc="268436427"/>
+        <entry arg="true" endPc="268436508" name="item" stackId="1" startPc="268436460"/>
+        <entry arg="true" endPc="268436561" name="v" stackId="1" startPc="268436538"/>
+        <entry arg="true" endPc="268436659" name="item" stackId="1" startPc="268436562"/>
+        <entry arg="true" endPc="268436712" name="v" stackId="1" startPc="268436689"/>
+        <entry arg="true" endPc="268436912" name="item" stackId="1" startPc="268436713"/>
+        <entry endPc="268436911" name="id" stackId="2" startPc="268436716"/>
+        <entry arg="true" endPc="268437056" name="v" stackId="1" startPc="268437033"/>
+        <entry arg="true" endPc="268437487" name="d" stackId="1" startPc="268437248"/>
+        <entry endPc="268437486" name="m" stackId="2" startPc="268437251"/>
+        <entry arg="true" endPc="268437607" name="info" stackId="1" startPc="268437488"/>
+        <entry endPc="268437606" name="p" stackId="2" startPc="268437491"/>
+        <entry arg="true" endPc="268437825" name="dc" stackId="1" startPc="268437706"/>
+        <entry arg="true" endPc="268437825" name="t" stackId="2" startPc="268437706"/>
+        <entry arg="true" endPc="268437825" name="font" stackId="3" startPc="268437706"/>
+        <entry arg="true" endPc="268437825" name="width" stackId="4" startPc="268437706"/>
+        <entry arg="true" endPc="268438517" name="code" stackId="1" startPc="268437826"/>
+        <entry arg="true" endPc="268438517" name="data" stackId="2" startPc="268437826"/>
+        <entry endPc="268438029" name="s" stackId="3" startPc="268437921"/>
+        <entry endPc="268438162" name="r" stackId="4" startPc="268438054"/>
+        <entry endPc="268438505" name="ds" stackId="5" startPc="268438166"/>
+        <entry endPc="268438324" name="i" stackId="6" startPc="268438229"/>
+        <entry endPc="268438314" name="d" stackId="7" startPc="268438229"/>
+        <entry endPc="268438490" name="shown" stackId="8" startPc="268438203"/>
+        <entry endPc="268438469" name="first" stackId="9" startPc="268438372"/>
+        <entry endPc="268438671" name="now" stackId="1" startPc="268438521"/>
+        <entry endPc="268438671" name="out" stackId="2" startPc="268438521"/>
+        <entry endPc="268438668" name="i" stackId="3" startPc="268438563"/>
+        <entry endPc="268438658" name="d" stackId="4" startPc="268438563"/>
+        <entry arg="true" endPc="268438811" name="d" stackId="1" startPc="268438672"/>
+        <entry arg="true" endPc="268438811" name="wholeLine" stackId="2" startPc="268438672"/>
+        <entry endPc="268438811" name="dir" stackId="3" startPc="268438675"/>
+        <entry endPc="268438808" name="i" stackId="4" startPc="268438718"/>
+        <entry endPc="268438798" name="f" stackId="5" startPc="268438718"/>
+        <entry arg="true" endPc="268439009" name="d" stackId="1" startPc="268438812"/>
+        <entry arg="true" endPc="268439009" name="wholeLine" stackId="2" startPc="268438812"/>
+        <entry endPc="268439008" name="index" stackId="3" startPc="268438815"/>
+        <entry arg="true" endPc="268439166" name="s" stackId="1" startPc="268439010"/>
+        <entry arg="true" endPc="268439517" name="dc" stackId="1" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="key" stackId="2" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="x" stackId="3" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="y" stackId="4" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="width" stackId="5" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="font" stackId="6" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="value" stackId="7" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="color" stackId="8" startPc="268439167"/>
+        <entry arg="true" endPc="268439517" name="centered" stackId="9" startPc="268439167"/>
+        <entry endPc="268439516" name="t" stackId="10" startPc="268439170"/>
+        <entry endPc="268439516" name="tw" stackId="11" startPc="268439170"/>
+        <entry endPc="268439516" name="clock" stackId="12" startPc="268439170"/>
+        <entry endPc="268439516" name="elapsed" stackId="13" startPc="268439170"/>
+        <entry endPc="268439516" name="distance" stackId="14" startPc="268439170"/>
+        <entry endPc="268439516" name="travel" stackId="15" startPc="268439170"/>
+        <entry endPc="268439516" name="phase" stackId="16" startPc="268439170"/>
+        <entry endPc="268439516" name="offset" stackId="17" startPc="268439170"/>
+        <entry endPc="268439728" name="now" stackId="1" startPc="268439521"/>
+        <entry endPc="268439988" name="shown" stackId="1" startPc="268439733"/>
+        <entry endPc="268439988" name="unique" stackId="2" startPc="268439733"/>
+        <entry endPc="268439914" name="i" stackId="3" startPc="268439770"/>
+        <entry endPc="268439904" name="d" stackId="4" startPc="268439770"/>
+        <entry endPc="268439904" name="key" stackId="5" startPc="268439770"/>
+        <entry arg="true" endPc="268440188" name="d" stackId="1" startPc="268440044"/>
+        <entry endPc="268440186" name="i" stackId="2" startPc="268440067"/>
+        <entry endPc="268440176" name="f" stackId="3" startPc="268440067"/>
+        <entry arg="true" endPc="268440386" name="path" stackId="1" startPc="268440189"/>
+        <entry arg="true" endPc="268440386" name="params" stackId="2" startPc="268440189"/>
+        <entry arg="true" endPc="268440386" name="kind" stackId="3" startPc="268440189"/>
+        <entry endPc="268440373" name="e" stackId="4" startPc="268440346"/>
+        <entry endPc="268440541" name="e" stackId="1" startPc="268440514"/>
+        <entry arg="true" endPc="268440622" name="d" stackId="1" startPc="268440555"/>
+        <entry endPc="268440698" name="i" stackId="1" startPc="268440657"/>
+        <entry endPc="268441213" name="m" stackId="1" startPc="268440794"/>
+        <entry endPc="268441133" name="i" stackId="2" startPc="268441014"/>
+        <entry endPc="268441123" name="f" stackId="3" startPc="268441014"/>
+        <entry endPc="268441123" name="label" stackId="4" startPc="268441014"/>
+        <entry endPc="268441356" name="i" stackId="1" startPc="268441248"/>
+        <entry arg="true" endPc="268441742" name="term" stackId="1" startPc="268441678"/>
+        <entry arg="true" endPc="268441761" name="enabled" stackId="1" startPc="268441743"/>
+        <entry arg="true" endPc="268441985" name="delta" stackId="1" startPc="268441762"/>
+        <entry endPc="268441984" name="n" stackId="2" startPc="268441765"/>
+        <entry arg="true" endPc="268442041" name="i" stackId="1" startPc="268441986"/>
+        <entry endPc="268442481" name="fav" stackId="1" startPc="268442062"/>
+        <entry endPc="268442481" name="savedRoutes" stackId="2" startPc="268442062"/>
+        <entry endPc="268442481" name="savedMask" stackId="3" startPc="268442062"/>
+        <entry endPc="268442481" name="savedOnly" stackId="4" startPc="268442062"/>
+        <entry endPc="268442481" name="old" stackId="5" startPc="268442062"/>
+        <entry endPc="268442481" name="configured" stackId="6" startPc="268442062"/>
+        <entry arg="true" endPc="268442605" name="bit" stackId="1" startPc="268442549"/>
+        <entry arg="true" endPc="268442605" name="enabled" stackId="2" startPc="268442549"/>
+        <entry endPc="268442605" name="next" stackId="3" startPc="268442552"/>
+        <entry endPc="268442824" name="params" stackId="1" startPc="268442609"/>
+        <entry endPc="268442803" name="i" stackId="2" startPc="268442724"/>
+        <entry endPc="268442793" name="f" stackId="3" startPc="268442724"/>
+        <entry endPc="268443152" name="m" stackId="1" startPc="268442829"/>
+        <entry endPc="268443661" name="m" stackId="1" startPc="268443157"/>
+        <entry arg="true" endPc="268443775" name="dc" stackId="1" startPc="268443739"/>
+        <entry arg="true" endPc="268443775" name="x" stackId="2" startPc="268443739"/>
+        <entry arg="true" endPc="268443775" name="y" stackId="3" startPc="268443739"/>
+        <entry arg="true" endPc="268443775" name="font" stackId="4" startPc="268443739"/>
+        <entry arg="true" endPc="268443775" name="t" stackId="5" startPc="268443739"/>
+        <entry arg="true" endPc="268443775" name="color" stackId="6" startPc="268443739"/>
+        <entry arg="true" endPc="268443775" name="justify" stackId="7" startPc="268443739"/>
+        <entry arg="true" endPc="268444009" name="kind" stackId="1" startPc="268443891"/>
+        <entry arg="true" endPc="268446648" name="dc" stackId="1" startPc="268444010"/>
+        <entry endPc="268446647" name="w" stackId="2" startPc="268444013"/>
+        <entry endPc="268446647" name="h" stackId="3" startPc="268444013"/>
+        <entry endPc="268446647" name="center" stackId="4" startPc="268444013"/>
+        <entry endPc="268446647" name="now" stackId="5" startPc="268444013"/>
+        <entry endPc="268446647" name="white" stackId="6" startPc="268444013"/>
+        <entry endPc="268446647" name="red" stackId="7" startPc="268444013"/>
+        <entry endPc="268446647" name="grey" stackId="8" startPc="268444013"/>
+        <entry endPc="268446647" name="left" stackId="9" startPc="268444013"/>
+        <entry endPc="268446647" name="mid" stackId="10" startPc="268444013"/>
+        <entry endPc="268446647" name="right" stackId="11" startPc="268444013"/>
+        <entry endPc="268446647" name="detailFont" stackId="12" startPc="268444013"/>
+        <entry endPc="268446647" name="titleFont" stackId="13" startPc="268444013"/>
+        <entry endPc="268446647" name="detailH" stackId="14" startPc="268444013"/>
+        <entry endPc="268446647" name="titleH" stackId="15" startPc="268444013"/>
+        <entry endPc="268446647" name="top" stackId="16" startPc="268444013"/>
+        <entry endPc="268446647" name="titleY" stackId="17" startPc="268444013"/>
+        <entry endPc="268446647" name="rowsY" stackId="18" startPc="268444013"/>
+        <entry endPc="268446647" name="footerY" stackId="19" startPc="268444013"/>
+        <entry endPc="268446647" name="heading" stackId="20" startPc="268444013"/>
+        <entry endPc="268446647" name="title" stackId="21" startPc="268444013"/>
+        <entry endPc="268446647" name="first" stackId="22" startPc="268444013"/>
+        <entry endPc="268446647" name="page" stackId="23" startPc="268444013"/>
+        <entry endPc="268446647" name="pages" stackId="24" startPc="268444013"/>
+        <entry endPc="268446647" name="y" stackId="25" startPc="268444013"/>
+        <entry endPc="268445157" name="listRows" stackId="26" startPc="268444505"/>
+        <entry endPc="268445157" name="stopH" stackId="27" startPc="268444505"/>
+        <entry endPc="268445157" name="stopPage" stackId="28" startPc="268444505"/>
+        <entry endPc="268445090" name="i" stackId="29" startPc="268444706"/>
+        <entry endPc="268445080" name="s" stackId="30" startPc="268444706"/>
+        <entry endPc="268445080" name="dist" stackId="31" startPc="268444706"/>
+        <entry endPc="268445080" name="display" stackId="32" startPc="268444706"/>
+        <entry endPc="268445080" name="distanceText" stackId="33" startPc="268444706"/>
+        <entry endPc="268445080" name="distanceW" stackId="34" startPc="268444706"/>
+        <entry endPc="268445080" name="labelW" stackId="35" startPc="268444706"/>
+        <entry endPc="268446392" name="rows" stackId="36" startPc="268445161"/>
+        <entry endPc="268446392" name="minRowH" stackId="37" startPc="268445161"/>
+        <entry endPc="268446392" name="rowH" stackId="38" startPc="268445161"/>
+        <entry endPc="268446284" name="i" stackId="39" startPc="268445404"/>
+        <entry endPc="268446274" name="d" stackId="40" startPc="268445404"/>
+        <entry endPc="268446274" name="remain" stackId="41" startPc="268445404"/>
+        <entry endPc="268446274" name="badgeColor" stackId="42" startPc="268445404"/>
+        <entry endPc="268446274" name="badgeX" stackId="43" startPc="268445404"/>
+        <entry endPc="268446274" name="badgeW" stackId="44" startPc="268445404"/>
+        <entry endPc="268446274" name="badgeH" stackId="45" startPc="268445404"/>
+        <entry endPc="268446274" name="badgeY" stackId="46" startPc="268445404"/>
+        <entry endPc="268446274" name="source" stackId="47" startPc="268445404"/>
+        <entry endPc="268446274" name="stale" stackId="48" startPc="268445404"/>
+        <entry endPc="268446274" name="label" stackId="49" startPc="268445404"/>
+        <entry endPc="268446274" name="eta" stackId="50" startPc="268445404"/>
+        <entry endPc="268446274" name="etaW" stackId="51" startPc="268445404"/>
+        <entry endPc="268446274" name="etaX" stackId="52" startPc="268445404"/>
+        <entry endPc="268446274" name="bodyX" stackId="53" startPc="268445404"/>
+        <entry endPc="268446274" name="bodyW" stackId="54" startPc="268445404"/>
+        <entry endPc="268446274" name="dataY" stackId="55" startPc="268445404"/>
+        <entry endPc="268446274" name="color" stackId="56" startPc="268445404"/>
+        <entry endPc="268446392" name="empty" stackId="57" startPc="268446297"/>
+        <entry endPc="268446647" name="footer" stackId="58" startPc="268444013"/>
+        <entry endPc="268446607" name="suffix" stackId="59" startPc="268446547"/>
+        <entry arg="true" endPc="268446697" name="text" stackId="1" startPc="268446678"/>
+        <entry arg="true" endPc="268446697" name="changed" stackId="2" startPc="268446678"/>
+        <entry arg="true" endPc="268446725" name="v" stackId="1" startPc="268446702"/>
+    </localVars>
+    <deviceInfo deviceVersion="3d0fb192a2cf01699aefd0f384af3f527e5885bd" partNumber="006-B4024-00"/>
+    <annotations>
+        <annotationEntry annotation="glance" class="SalinaGlance" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="StopTitle"/>
+        <annotationEntry annotation="glance" class="SalinaApp" module="globals" symbol="getInitialView"/>
+        <annotationEntry annotation="glance" class="SalinaGlance" module="globals" symbol="onUpdate"/>
+        <annotationEntry annotation="glance" class="SalinaApp" module="globals" symbol="getGlanceView"/>
+        <annotationEntry annotation="glance" class="SalinaApp" module="globals" symbol="initialize"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="ApiTitle"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="49" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/SalinaGlance" offset="170" parentId="globals" symbolId="SalinaGlance" type="class"/>
+        <dataEntry label="globals/SalinaApp" offset="223" parentId="globals" symbolId="SalinaApp" type="class"/>
+        <dataEntry label="globals/SalinaMenuDelegate" offset="441" parentId="globals" symbolId="SalinaMenuDelegate" type="class"/>
+        <dataEntry label="globals/SalinaRouteChoiceDelegate" offset="503" parentId="globals" symbolId="SalinaRouteChoiceDelegate" type="class"/>
+        <dataEntry label="globals/SalinaFilterDelegate" offset="574" parentId="globals" symbolId="SalinaFilterDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="645" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/SalinaFavoriteDelegate" offset="689" parentId="globals" symbolId="SalinaFavoriteDelegate" type="class"/>
+        <dataEntry label="globals/SalinaDelegate" offset="760" parentId="globals" symbolId="SalinaDelegate" type="class"/>
+        <dataEntry label="globals/SalinaView" offset="858" parentId="globals" symbolId="SalinaView" type="class"/>
+        <dataEntry label="globals/SalinaSearchDelegate" offset="1505" parentId="globals" symbolId="SalinaSearchDelegate" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1576" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1611" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435468" name="&lt;init&gt;" parent="SalinaGlance" startPc="268435457">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435480" name="&lt;init&gt;" parent="SalinaApp" startPc="268435469">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435495" name="initialize" parent="SalinaGlance" startPc="268435481">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435851" name="onUpdate" parent="SalinaGlance" startPc="268435496">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435907" name="getInitialView" parent="SalinaApp" startPc="268435852">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435922" name="initialize" parent="SalinaApp" startPc="268435908">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435950" name="getGlanceView" parent="SalinaApp" startPc="268435923">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435962" name="&lt;init&gt;" parent="SalinaMenuDelegate" startPc="268435951">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435974" name="&lt;init&gt;" parent="SalinaRouteChoiceDelegate" startPc="268435963">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435986" name="&lt;init&gt;" parent="SalinaFilterDelegate" startPc="268435975">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436006" name="&lt;init&gt;" parent="Rez" startPc="268435987">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436018" name="&lt;init&gt;" parent="SalinaFavoriteDelegate" startPc="268436007">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436030" name="&lt;init&gt;" parent="SalinaDelegate" startPc="268436019">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436105" name="&lt;init&gt;" parent="SalinaView" startPc="268436031">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436117" name="&lt;init&gt;" parent="SalinaSearchDelegate" startPc="268436106">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436141" name="initialize" parent="SalinaMenuDelegate" startPc="268436118">
+            <param id="v"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436426" name="onSelect" parent="SalinaMenuDelegate" startPc="268436142">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436459" name="initialize" parent="SalinaRouteChoiceDelegate" startPc="268436427">
+            <param id="v"/>
+            <param id="d"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436508" name="onSelect" parent="SalinaRouteChoiceDelegate" startPc="268436460">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436537" name="onBack" parent="SalinaFilterDelegate" startPc="268436509">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436561" name="initialize" parent="SalinaFilterDelegate" startPc="268436538">
+            <param id="v"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436659" name="onSelect" parent="SalinaFilterDelegate" startPc="268436562">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436688" name="onBack" parent="SalinaFavoriteDelegate" startPc="268436660">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436712" name="initialize" parent="SalinaFavoriteDelegate" startPc="268436689">
+            <param id="v"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436912" name="onSelect" parent="SalinaFavoriteDelegate" startPc="268436713">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436996" name="onBack" parent="SalinaDelegate" startPc="268436913">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437016" name="onPreviousPage" parent="SalinaDelegate" startPc="268436997">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437032" name="onMenu" parent="SalinaDelegate" startPc="268437017">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437056" name="initialize" parent="SalinaDelegate" startPc="268437033">
+            <param id="v"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437072" name="onSelect" parent="SalinaDelegate" startPc="268437057">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437092" name="onNextPage" parent="SalinaDelegate" startPc="268437073">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437247" name="select" parent="SalinaView" startPc="268437093">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437487" name="showRouteChoice" parent="SalinaView" startPc="268437248">
+            <param id="d"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437607" name="onPosition" parent="SalinaView" startPc="268437488">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437705" name="showFavorites" parent="SalinaView" startPc="268437608">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437825" name="fit" parent="SalinaView" startPc="268437706">
+            <param id="dc"/>
+            <param id="t"/>
+            <param id="font"/>
+            <param id="width"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438517" name="onResponse" parent="SalinaView" startPc="268437826">
+            <param id="code"/>
+            <param id="data"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438671" name="displayRows" parent="SalinaView" startPc="268438518">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438811" name="favoriteIndex" parent="SalinaView" startPc="268438672">
+            <param id="d"/>
+            <param id="wholeLine"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439009" name="toggleRoute" parent="SalinaView" startPc="268438812">
+            <param id="d"/>
+            <param id="wholeLine"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439166" name="chooseStop" parent="SalinaView" startPc="268439010">
+            <param id="s"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439517" name="marquee" parent="SalinaView" startPc="268439167">
+            <param id="dc"/>
+            <param id="key"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="width"/>
+            <param id="font"/>
+            <param id="value"/>
+            <param id="color"/>
+            <param id="centered"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439729" name="tick" parent="SalinaView" startPc="268439518">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439989" name="routesFromBoard" parent="SalinaView" startPc="268439730">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440043" name="applyFilters" parent="SalinaView" startPc="268439990">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440188" name="isFavoriteRoute" parent="SalinaView" startPc="268440044">
+            <param id="d"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440386" name="request" parent="SalinaView" startPc="268440189">
+            <param id="path"/>
+            <param id="params"/>
+            <param id="kind"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440554" name="locate" parent="SalinaView" startPc="268440387">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440622" name="sourceLabel" parent="SalinaView" startPc="268440555">
+            <param id="d"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440700" name="stopIsFavorite" parent="SalinaView" startPc="268440623">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440790" name="saveRouteSettings" parent="SalinaView" startPc="268440701">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441214" name="showFavoriteRoutesMenu" parent="SalinaView" startPc="268440791">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441476" name="toggleFavorite" parent="SalinaView" startPc="268441215">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441581" name="returnBoard" parent="SalinaView" startPc="268441477">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441677" name="onHide" parent="SalinaView" startPc="268441582">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441742" name="searchStops" parent="SalinaView" startPc="268441678">
+            <param id="term"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441761" name="setOnlyFavorites" parent="SalinaView" startPc="268441743">
+            <param id="enabled"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441985" name="move" parent="SalinaView" startPc="268441762">
+            <param id="delta"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442041" name="removeRoute" parent="SalinaView" startPc="268441986">
+            <param id="i"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442548" name="onShow" parent="SalinaView" startPc="268442042">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442605" name="setTransport" parent="SalinaView" startPc="268442549">
+            <param id="bit"/>
+            <param id="enabled"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442825" name="refresh" parent="SalinaView" startPc="268442606">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443153" name="showTransportMenu" parent="SalinaView" startPc="268442826">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443662" name="menu" parent="SalinaView" startPc="268443154">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443738" name="hasUrl" parent="SalinaView" startPc="268443663">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443775" name="txt" parent="SalinaView" startPc="268443739">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="font"/>
+            <param id="t"/>
+            <param id="color"/>
+            <param id="justify"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443804" name="searchDefault" parent="SalinaView" startPc="268443776">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443875" name="loadRoutes" parent="SalinaView" startPc="268443805">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443890" name="initialize" parent="SalinaView" startPc="268443876">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268444009" name="transportBit" parent="SalinaView" startPc="268443891">
+            <param id="kind"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446648" name="onUpdate" parent="SalinaView" startPc="268444010">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446677" name="resetScroll" parent="SalinaView" startPc="268446649">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446697" name="onTextEntered" parent="SalinaSearchDelegate" startPc="268446678">
+            <param id="text"/>
+            <param id="changed"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446701" name="onCancel" parent="SalinaSearchDelegate" startPc="268446698">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446725" name="initialize" parent="SalinaSearchDelegate" startPc="268446702">
+            <param id="v"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

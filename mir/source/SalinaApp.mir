@@ -1,0 +1,391 @@
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Application,1,14,25]; ]
+import Toybox.Application;
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [WatchUi,2,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [Graphics,3,14,22]; ]
+import Toybox.Graphics;
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 4; @symbol_importdef<0> = [Toybox,4,7,13]; @symbol_importdef<1> = [Lang,4,14,18]; ]
+import Toybox.Lang;
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 5; @symbol_importdef<0> = [Toybox,5,7,13]; @symbol_importdef<1> = [Time,5,14,18]; ]
+import Toybox.Time;
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 7; @symbol_classdef = [SalinaApp,7,6,15]; @symbol_extends<0> = [Application,7,24,35]; @symbol_extends<1> = [AppBase,7,36,43]; ]
+class SalinaApp extends Application.AppBase {
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 7; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 8; @symbol_functiondef = [initialize,8,13,23]; ]
+    function initialize() as Void {
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_8_26_8_50_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 8 28 ]
+        symbol [ AppBase %tmp.2 8 28 35 ];
+        %tmp.2 = getv ? :AppBase;
+        symbol [ initialize %tmp.3 8 36 46 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_8_26_8_50_stop:
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 9; @symbol_functiondef = [getInitialView,9,13,27]; ]
+    function getInitialView() {
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_9_30_12_4_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 10 8 ]
+        [ "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_9_30_12_4_start" "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_9_30_12_4_stop" ]
+        %view.1 = local;
+        symbol [ view %view.1 10 12 16 ];
+        symbol [ SalinaView %tmp.4 10 23 33 ];
+        %tmp.4 = getv ? :SalinaView;
+        %tmp.1 = newc %tmp.4 ();
+        lputv %view.1 %tmp.1;
+        symbol [ view %view.1 10 12 16 ];
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 11 8 ]
+        %tmp.5 = newa 2;
+        %tmp.6 = lgetv %view.1;
+        symbol [ view %tmp.6 11 16 20 ];
+        %tmp.7 = dup %tmp.5;
+        %tmp.8 = aputv %tmp.7 0 %tmp.6;
+        symbol [ SalinaDelegate %tmp.12 11 26 40 ];
+        %tmp.12 = getv ? :SalinaDelegate;
+        %tmp.13 = lgetv %view.1;
+        symbol [ view %tmp.13 11 41 45 ];
+        %tmp.9 = newc %tmp.12 (%tmp.13);
+        %tmp.14 = dup %tmp.8;
+        %tmp.15 = aputv %tmp.14 1 %tmp.9;
+        ret %tmp.15;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_9_30_12_4_stop:
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 13; @symbol_functiondef = [getGlanceView,13,13,26]; ]
+    function getGlanceView() {
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_13_29_13_60_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 13 31 ]
+        %tmp.1 = newa 1;
+        symbol [ SalinaGlance %tmp.5 13 43 55 ];
+        %tmp.5 = getv ? :SalinaGlance;
+        %tmp.2 = newc %tmp.5 ();
+        %tmp.6 = dup %tmp.1;
+        %tmp.7 = aputv %tmp.6 0 %tmp.2;
+        ret %tmp.7;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_13_29_13_60_stop:
+    }
+}
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 17; glance = true; @symbol_classdef = [SalinaGlance,17,6,18]; @symbol_extends<0> = [WatchUi,17,27,34]; @symbol_extends<1> = [GlanceView,17,35,45]; ]
+class SalinaGlance extends WatchUi.GlanceView {
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 17; ]
+    <init> {
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 17; ]
+    static
+    <init> {
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 18; @symbol_functiondef = [initialize,18,13,23]; ]
+    function initialize() as Void {
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_18_26_18_53_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 18 28 ]
+        symbol [ GlanceView %tmp.2 18 28 38 ];
+        %tmp.2 = getv ? :GlanceView;
+        symbol [ initialize %tmp.3 18 39 49 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        invoke %tmp.2 %tmp.3();
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_18_26_18_53_stop:
+    }
+    [ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 19; @symbol_functiondef = [onUpdate,19,13,21]; @symbol_param<0> = [dc,19,22,24]; @symbol_param<0>_type<0> = [Dc,19,28,30]; ]
+    function onUpdate(dc as Dc) as Void {
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_19_40_35_4_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 20 8 ]
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 20 8 10 ];
+        symbol [ setColor %tmp.2 20 11 19 ];
+        %tmp.2 = getv function %tmp.1 :setColor;
+        symbol [ Graphics %tmp.3 20 20 28 ];
+        %tmp.3 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.4 20 29 40 ];
+        %tmp.4 = getv %tmp.3 :COLOR_WHITE;
+        symbol [ Graphics %tmp.5 20 41 49 ];
+        %tmp.5 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.6 20 50 61 ];
+        %tmp.6 = getv %tmp.5 :COLOR_BLACK;
+        invoke %tmp.1 %tmp.2(%tmp.4, %tmp.6);
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 20 63 ]
+        %tmp.7 = lgetv %dc;
+        symbol [ dc %tmp.7 20 63 65 ];
+        symbol [ clear %tmp.8 20 66 71 ];
+        %tmp.8 = getv function %tmp.7 :clear;
+        invoke %tmp.7 %tmp.8();
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 21 8 ]
+        %tmp.9 = lgetv %dc;
+        symbol [ dc %tmp.9 21 8 10 ];
+        symbol [ setColor %tmp.10 21 11 19 ];
+        %tmp.10 = getv function %tmp.9 :setColor;
+        symbol [ Graphics %tmp.11 21 20 28 ];
+        %tmp.11 = getm $.Toybox.Graphics;
+        symbol [ COLOR_RED %tmp.12 21 29 38 ];
+        %tmp.12 = getv %tmp.11 :COLOR_RED;
+        symbol [ Graphics %tmp.13 21 39 47 ];
+        %tmp.13 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.14 21 48 65 ];
+        %tmp.14 = getv %tmp.13 :COLOR_TRANSPARENT;
+        invoke %tmp.9 %tmp.10(%tmp.12, %tmp.14);
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 22 8 ]
+        %tmp.15 = lgetv %dc;
+        symbol [ dc %tmp.15 22 8 10 ];
+        symbol [ fillRectangle %tmp.16 22 11 24 ];
+        %tmp.16 = getv function %tmp.15 :fillRectangle;
+        %tmp.17 = 0;
+        %tmp.18 = 0;
+        %tmp.19 = 4;
+        %tmp.20 = lgetv %dc;
+        symbol [ dc %tmp.20 22 31 33 ];
+        symbol [ getHeight %tmp.21 22 34 43 ];
+        %tmp.21 = getv function %tmp.20 :getHeight;
+        %tmp.22 = invoke %tmp.20 %tmp.21();
+        invoke %tmp.15 %tmp.16(%tmp.17, %tmp.18, %tmp.19, %tmp.22);
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 23 8 ]
+        %tmp.23 = lgetv %dc;
+        symbol [ dc %tmp.23 23 8 10 ];
+        symbol [ setColor %tmp.24 23 11 19 ];
+        %tmp.24 = getv function %tmp.23 :setColor;
+        symbol [ Graphics %tmp.25 23 20 28 ];
+        %tmp.25 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.26 23 29 40 ];
+        %tmp.26 = getv %tmp.25 :COLOR_WHITE;
+        symbol [ Graphics %tmp.27 23 41 49 ];
+        %tmp.27 = getm $.Toybox.Graphics;
+        symbol [ COLOR_TRANSPARENT %tmp.28 23 50 67 ];
+        %tmp.28 = getv %tmp.27 :COLOR_TRANSPARENT;
+        invoke %tmp.23 %tmp.24(%tmp.26, %tmp.28);
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 24 8 ]
+        %tmp.29 = lgetv %dc;
+        symbol [ dc %tmp.29 24 8 10 ];
+        symbol [ drawText %tmp.30 24 11 19 ];
+        %tmp.30 = getv function %tmp.29 :drawText;
+        %tmp.31 = 12;
+        %tmp.32 = 1;
+        symbol [ Graphics %tmp.33 24 25 33 ];
+        %tmp.33 = getm $.Toybox.Graphics;
+        symbol [ FONT_SMALL %tmp.34 24 34 44 ];
+        %tmp.34 = getv %tmp.33 :FONT_SMALL;
+        %tmp.35 = "ŠALINA BRNO";
+        symbol [ Graphics %tmp.36 24 59 67 ];
+        %tmp.36 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.37 24 68 85 ];
+        %tmp.37 = getv %tmp.36 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.29 %tmp.30(%tmp.31, %tmp.32, %tmp.34, %tmp.35, %tmp.37);
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 25 8 ]
+        [ "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_19_40_35_4_start" "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_19_40_35_4_stop" ]
+        %label.1 = local;
+        symbol [ label %label.1 25 12 17 ];
+        %tmp.38 = "Otevři pro odjezdy";
+        lputv %label.1 %tmp.38;
+        symbol [ label %label.1 25 12 17 ];
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 26 8 ]
+        [ "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_19_40_35_4_start" "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_19_40_35_4_stop" ]
+        %saved.2 = local;
+        symbol [ saved %saved.2 26 12 17 ];
+        symbol [ Application %tmp.39 26 18 29 ];
+        %tmp.39 = getm $.Toybox.Application;
+        symbol [ Storage %tmp.40 26 30 37 ];
+        %tmp.40 = getv %tmp.39 :Storage;
+        symbol [ getValue %tmp.41 26 38 46 ];
+        %tmp.41 = getv function %tmp.40 :getValue;
+        %tmp.42 = "lastGlance";
+        %tmp.43 = invoke %tmp.40 %tmp.41(%tmp.42);
+        lputv %saved.2 %tmp.43;
+        symbol [ saved %saved.2 26 12 17 ];
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 27 8 ]
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_8_33_8_if_stmt:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_11_27_45_begin:
+        %tmp.44 = lgetv %saved.2;
+        symbol [ saved %tmp.44 27 11 16 ];
+        %tmp.45 = null;
+        %tmp.46 = ne %tmp.44 %tmp.45;
+        bf %tmp.46 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_8_33_8_if_end;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_28_27_45_true:
+        %tmp.47 = lgetv %saved.2;
+        symbol [ saved %tmp.47 27 28 33 ];
+        %tmp.48 = as %tmp.47 { (!Null) };
+        symbol [ Dictionary %tmp.50 27 45 55 ];
+        %tmp.50 = getv ? :Dictionary;
+        %tmp.51 = isa %tmp.48 %tmp.50;
+        push %tmp.51;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_28_27_45_end:
+        %tmp.52 = phi [%tmp.46 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_11_27_45_begin] [%tmp.51 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_28_27_45_true] [%tmp.52 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_28_27_45_end];
+        bf %tmp.52 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_8_33_8_if_end;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_8_33_8_if_true:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_57_33_8_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 28 12 ]
+        [ "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_57_33_8_start" "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_57_33_8_stop" ]
+        %age.3 = local;
+        symbol [ age %age.3 28 16 19 ];
+        symbol [ Time %tmp.53 28 20 24 ];
+        %tmp.53 = getm $.Toybox.Time;
+        symbol [ now %tmp.54 28 25 28 ];
+        %tmp.54 = getv function %tmp.53 :now;
+        %tmp.55 = invoke %tmp.53 %tmp.54();
+        symbol [ value %tmp.56 28 31 36 ];
+        %tmp.56 = getv function %tmp.55 :value;
+        %tmp.57 = invoke %tmp.55 %tmp.56();
+        %tmp.58 = lgetv %saved.2;
+        symbol [ saved %tmp.58 28 39 44 ];
+        %tmp.59 = as %tmp.58 { (Dictionary) && (!Null) };
+        %tmp.60 = "generated";
+        %tmp.61 = agetv %tmp.59 %tmp.60;
+        %tmp.62 = sub %tmp.57 %tmp.61;
+        lputv %age.3 %tmp.62;
+        symbol [ age %age.3 28 16 19 ];
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 29 12 ]
+        [ "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_57_33_8_start" "C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_57_33_8_stop" ]
+        %dep.4 = local;
+        symbol [ dep %dep.4 29 16 19 ];
+        %tmp.63 = lgetv %saved.2;
+        symbol [ saved %tmp.63 29 20 25 ];
+        %tmp.64 = as %tmp.63 { (Dictionary) && (!Null) };
+        %tmp.65 = "departure";
+        %tmp.66 = agetv %tmp.64 %tmp.65;
+        symbol [ Time %tmp.67 29 39 43 ];
+        %tmp.67 = getm $.Toybox.Time;
+        symbol [ now %tmp.68 29 44 47 ];
+        %tmp.68 = getv function %tmp.67 :now;
+        %tmp.69 = invoke %tmp.67 %tmp.68();
+        symbol [ value %tmp.70 29 50 55 ];
+        %tmp.70 = getv function %tmp.69 :value;
+        %tmp.71 = invoke %tmp.69 %tmp.70();
+        %tmp.72 = sub %tmp.66 %tmp.71;
+        lputv %dep.4 %tmp.72;
+        symbol [ dep %dep.4 29 16 19 ];
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 30 12 ]
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_stmt:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_15_30_116_begin:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_15_30_42_begin:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_15_30_30_begin:
+        %tmp.73 = lgetv %age.3;
+        symbol [ age %tmp.73 30 15 18 ];
+        %tmp.74 = 0;
+        %tmp.75 = gte %tmp.73 %tmp.74;
+        bf %tmp.75 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_else_false;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_25_30_30_true:
+        %tmp.76 = lgetv %age.3;
+        symbol [ age %tmp.76 30 25 28 ];
+        %tmp.77 = 120;
+        %tmp.78 = lte %tmp.76 %tmp.77;
+        push %tmp.78;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_25_30_30_end:
+        %tmp.79 = phi [%tmp.75 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_15_30_30_begin] [%tmp.78 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_25_30_30_true] [%tmp.79 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_25_30_30_end];
+        bf %tmp.79 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_else_false;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_37_30_42_true:
+        %tmp.80 = lgetv %dep.4;
+        symbol [ dep %tmp.80 30 37 40 ];
+        %tmp.81 = 0;
+        %tmp.82 = gte %tmp.80 %tmp.81;
+        push %tmp.82;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_37_30_42_end:
+        %tmp.83 = phi [%tmp.79 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_15_30_42_begin] [%tmp.82 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_37_30_42_true] [%tmp.83 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_37_30_42_end];
+        bf %tmp.83 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_else_false;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_47_30_116_true:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_48_30_113_begin:
+        %tmp.84 = lgetv %saved.2;
+        symbol [ saved %tmp.84 30 48 53 ];
+        %tmp.85 = as %tmp.84 { (Dictionary) && (!Null) };
+        %tmp.86 = "observed";
+        %tmp.87 = agetv %tmp.85 %tmp.86;
+        %tmp.88 = null;
+        %tmp.89 = eq %tmp.87 %tmp.88;
+        bt %tmp.89 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_true;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_75_30_113_false:
+        symbol [ Time %tmp.90 30 75 79 ];
+        %tmp.90 = getm $.Toybox.Time;
+        symbol [ now %tmp.91 30 80 83 ];
+        %tmp.91 = getv function %tmp.90 :now;
+        %tmp.92 = invoke %tmp.90 %tmp.91();
+        symbol [ value %tmp.93 30 86 91 ];
+        %tmp.93 = getv function %tmp.92 :value;
+        %tmp.94 = invoke %tmp.92 %tmp.93();
+        %tmp.95 = lgetv %saved.2;
+        symbol [ saved %tmp.95 30 94 99 ];
+        %tmp.96 = as %tmp.95 { (Dictionary) && (!Null) };
+        %tmp.97 = "observed";
+        %tmp.98 = agetv %tmp.96 %tmp.97;
+        %tmp.99 = sub %tmp.94 %tmp.98;
+        %tmp.100 = 120;
+        %tmp.101 = lte %tmp.99 %tmp.100;
+        push %tmp.101;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_75_30_113_end:
+        %tmp.102 = phi [%tmp.89 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_48_30_113_begin] [%tmp.101 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_75_30_113_false] [%tmp.102 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_75_30_113_end];
+        push %tmp.102;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_47_30_116_end:
+        %tmp.103 = phi [%tmp.83 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_15_30_116_begin] [%tmp.102 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_47_30_116_true] [%tmp.103 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_47_30_116_end];
+        bf %tmp.103 @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_else_false;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_true:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_119_32_12_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 31 16 ]
+        %tmp.104 = lgetv %saved.2;
+        symbol [ saved %tmp.104 31 22 27 ];
+        %tmp.105 = as %tmp.104 { (Dictionary) && (!Null) };
+        %tmp.106 = "line";
+        %tmp.107 = agetv %tmp.105 %tmp.106;
+        %tmp.108 = " · ";
+        %tmp.109 = add %tmp.107 %tmp.108;
+        %tmp.110 = lgetv %dep.4;
+        symbol [ dep %tmp.110 31 44 47 ];
+        %tmp.111 = 59;
+        %tmp.112 = add %tmp.110 %tmp.111;
+        %tmp.113 = 60;
+        %tmp.114 = div %tmp.112 %tmp.113;
+        symbol [ toString %tmp.115 31 56 64 ];
+        %tmp.115 = getv function %tmp.114 :toString;
+        %tmp.116 = invoke %tmp.114 %tmp.115();
+        %tmp.117 = add %tmp.109 %tmp.116;
+        %tmp.118 = " min · ";
+        %tmp.119 = add %tmp.117 %tmp.118;
+        %tmp.120 = lgetv %saved.2;
+        symbol [ saved %tmp.120 31 77 82 ];
+        %tmp.121 = as %tmp.120 { (Dictionary) && (!Null) };
+        %tmp.122 = "source";
+        %tmp.123 = agetv %tmp.121 %tmp.122;
+        %tmp.124 = add %tmp.119 %tmp.123;
+        lputv %label.1 %tmp.124;
+        symbol [ label %label.1 31 16 21 ];
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_119_32_12_stop:
+        goto @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_end;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_else_false:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_32_19_32_51_start:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 32 20 ]
+        %tmp.125 = "Otevři pro aktualizaci";
+        lputv %label.1 %tmp.125;
+        symbol [ label %label.1 32 20 25 ];
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_32_19_32_51_stop:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_30_12_32_51_if_end:
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_57_33_8_stop:
+        goto @C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_8_33_8_if_end;
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_27_8_33_8_if_end:
+[ "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc" 34 8 ]
+        %tmp.126 = lgetv %dc;
+        symbol [ dc %tmp.126 34 8 10 ];
+        symbol [ drawText %tmp.127 34 11 19 ];
+        %tmp.127 = getv function %tmp.126 :drawText;
+        %tmp.128 = 12;
+        %tmp.129 = lgetv %dc;
+        symbol [ dc %tmp.129 34 23 25 ];
+        symbol [ getHeight %tmp.130 34 26 35 ];
+        %tmp.130 = getv function %tmp.129 :getHeight;
+        %tmp.131 = invoke %tmp.129 %tmp.130();
+        %tmp.132 = 2;
+        %tmp.133 = div %tmp.131 %tmp.132;
+        symbol [ Graphics %tmp.134 34 40 48 ];
+        %tmp.134 = getm $.Toybox.Graphics;
+        symbol [ FONT_TINY %tmp.135 34 49 58 ];
+        %tmp.135 = getv %tmp.134 :FONT_TINY;
+        %tmp.136 = lgetv %label.1;
+        symbol [ label %tmp.136 34 59 64 ];
+        symbol [ Graphics %tmp.137 34 65 73 ];
+        %tmp.137 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_LEFT %tmp.138 34 74 91 ];
+        %tmp.138 = getv %tmp.137 :TEXT_JUSTIFY_LEFT;
+        invoke %tmp.126 %tmp.127(%tmp.128, %tmp.133, %tmp.135, %tmp.136, %tmp.138);
+C__Users_adasd_Documents_GitHub_GarminSalina_garmin_source_SalinaApp_mc_19_40_35_4_stop:
+    }
+}
+[ @file = "C:\Users\adasd\Documents\GitHub\GarminSalina\garmin\source\SalinaApp.mc"; @line = 1; ]
+<init> {
+}

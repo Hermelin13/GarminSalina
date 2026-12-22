@@ -1,0 +1,10 @@
+<resources>
+ <properties>
+  <property id="apiUrl" type="string">https://program-inch-deutschland-superb.trycloudflare.com</property>
+  <property id="defaultStop" type="string">Hlavní nádraží</property>
+ </properties>
+ <settings>
+  <setting propertyKey="@Properties.apiUrl" title="@Strings.ApiTitle"><settingConfig type="alphaNumeric"/></setting>
+  <setting propertyKey="@Properties.defaultStop" title="@Strings.StopTitle"><settingConfig type="alphaNumeric"/></setting>
+ </settings>
+</resources>

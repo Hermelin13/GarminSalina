@@ -1,0 +1,41 @@
+{
+  "settings" : [ {
+    "key" : "apiUrl",
+    "valueType" : "string",
+    "defaultValue" : "http://127.0.0.1:8080",
+    "configTitle" : "ApiTitle",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "defaultStop",
+    "valueType" : "string",
+    "defaultValue" : "Hlavní nádraží",
+    "configTitle" : "StopTitle",
+    "configPrompt" : null,
+    "configType" : "alphaNumeric",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : null,
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "valyrian" : {
+      "StopTitle" : "Výchozí zastávka (název)",
+      "ApiTitle" : "Adresa HTTPS serveru",
+      "AppName" : "Šalina Brno"
+    }
+  }
+}

@@ -444,7 +444,14 @@ class SalinaView extends WatchUi.View {
     function loadCompactFonts(w){
         if(salinaBodyFont!=null){return;}
         try {
-            if(w>=410){
+            // SALINALIVE 0.5.2: compact font layout for original Venu Sq
+            // Only small rectangular screens use this branch. Existing round
+            // MIP and larger AMOLED devices retain the tested layout.
+            if(w<300){
+                salinaMetaFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact19);
+                salinaBodyFont=salinaMetaFont;
+                salinaTitleFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact23);
+            }else if(w>=410){
                 salinaMetaFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact23);
                 salinaBodyFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact28);
                 salinaTitleFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact32);
@@ -592,7 +599,7 @@ class SalinaView extends WatchUi.View {
             var minRowH=bodyH+metaH+lineGap+4;
             boardPageSize=available/minRowH;
             if(boardPageSize<1){boardPageSize=1;}
-            var maxRows=isRound?3:4;
+            var maxRows=isRound?3:(w<300?2:4);
             if(boardPageSize>maxRows){boardPageSize=maxRows;}
             var rowH=available/boardPageSize;
             if(cursor>=rows.size()){cursor=rows.size()>0?rows.size()-1:0;}

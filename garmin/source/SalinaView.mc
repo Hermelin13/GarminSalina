@@ -30,6 +30,8 @@ class SalinaView extends WatchUi.View {
     var message = "Načítám…";
     var cursor = 0;
     var boardPageSize = 3;
+    // SALINALIVE 0.7.2: reserve room for resting hands, conservative footer.
+    var hybridHands = false;
     // Compact fonts are lazy-loaded only by the responsive renderer.
     var salinaMetaFont = null;
     var salinaBodyFont = null;
@@ -48,6 +50,8 @@ class SalinaView extends WatchUi.View {
     function initialize() { View.initialize(); }
     function onShow() as Void {
         visible=true;
+        // Capability check only; let the device manage its resting hands.
+        hybridHands=(WatchUi.View has :setClockHandPosition);
         if (!started) {
             started=true;
             var fav=Application.Storage.getValue("favs"); if(fav instanceof Array){favorites=fav;}
@@ -369,7 +373,7 @@ class SalinaView extends WatchUi.View {
         if(i>=0 && i<favoriteRoutes.size()){favoriteRoutes.remove(favoriteRoutes[i]);saveRouteSettings();}
     }
     function menu(){
-        var m=new WatchUi.Menu2({:title=>"ŠALINA BRNO"});
+        var m=new WatchUi.Menu2({:title=>"Šalina Live"});
         m.addItem(new WatchUi.MenuItem("Najít zastávku",null,:search,{}));
         m.addItem(new WatchUi.MenuItem("Nejbližší GPS",null,:near,{}));
         m.addItem(new WatchUi.MenuItem("Oblíbené zastávky",favorites.size().toString()+" uložených",:favs,{}));
@@ -523,7 +527,7 @@ class SalinaView extends WatchUi.View {
         var bodyH=dc.getFontHeight(bodyFont);
         var titleH=dc.getFontHeight(titleFont);
         var gap=w/80;if(gap<3){gap=3;}
-        var top=isRound?h*9/100:10;
+        var top=isRound?(hybridHands?h*8/100:h*9/100):10;
         var titleY=top+metaH+gap;
         var rowsY=titleY+titleH+2*gap;
         // The entire footer, including descenders, must be inside the circle.
@@ -533,7 +537,7 @@ class SalinaView extends WatchUi.View {
 
         var heading=mode.equals("board")?(onlyFavorites?"MENU · OBLÍBENÉ":(transportMask!=15?"MENU · FILTR":"MENU")):"MENU";
         if(!System.getDeviceSettings().isTouchScreen){
-            heading=mode.equals("board")?(onlyFavorites?"OBLÍBENÉ SPOJE":(transportMask!=15?"FILTROVANÉ ODJEZDY":"ŠALINA BRNO")):"ŠALINA BRNO";
+            heading=mode.equals("board")?(onlyFavorites?"OBLÍBENÉ SPOJE":(transportMask!=15?"FILTROVANÉ ODJEZDY":"Šalina Live")):"Šalina Live";
         }
         var headingInset=safeInset(w,h,top,metaH,isRound);
         var headingW=w-2*headingInset;
@@ -556,11 +560,21 @@ class SalinaView extends WatchUi.View {
             if(stopPage>4){stopPage=4;}
             // Stretch the rows within the available area, but never into the footer.
             stopH=available/stopPage;
+            if(hybridHands && isRound && w>=300){
+                // Keep one list item on either side of the hands. No motor API.
+                stopH=h/2-h*8/100-rowsY;
+                if(stopH>rowsEnd-h/2-h*8/100){stopH=rowsEnd-h/2-h*8/100;}
+                if(stopH>=bodyH+2*gap){stopPage=2;}
+                else{stopPage=1;stopH=rowsEnd-h/2-h*8/100;}
+            }
             if(cursor>=listRows.size()){cursor=listRows.size()>0?listRows.size()-1:0;}
             first=(cursor/stopPage)*stopPage;
             page=(first/stopPage)+1;
             pages=(listRows.size()+stopPage-1)/stopPage;
             for(var i=first;i<listRows.size() && i<first+stopPage;i++){
+                if(hybridHands && isRound && w>=300){
+                    y=(stopPage==2 && i==first)?rowsY:h/2+h*8/100;
+                }
                 var s=listRows[i];
                 var dist=mode.equals("stops")?s["distance"]:null;
                 var display=mode.equals("routes")?(s["line"]+" · "+s["direction"]+(isFavoriteRoute(s)?" ★":"")):s["name"];
@@ -591,7 +605,7 @@ class SalinaView extends WatchUi.View {
             }
             if(listRows.size()==0){
                 var emptyList=mode.equals("routes")?"Žádné linky":(repairOldId!=null?(busy?"Hledám zastávku…":"Náhrada nenalezena"):"Žádné zastávky");
-                responsiveEmpty(dc,w,h,rowsY,rowsEnd,bodyFont,emptyList,isRound);
+                responsiveEmpty(dc,w,h,(hybridHands && isRound && w>=300)?h/2+h*8/100:rowsY,rowsEnd,bodyFont,emptyList,isRound);
             }
         }else{
             var rows=displayRows();
@@ -602,12 +616,22 @@ class SalinaView extends WatchUi.View {
             var maxRows=isRound?3:(w<300?2:4);
             if(boardPageSize>maxRows){boardPageSize=maxRows;}
             var rowH=available/boardPageSize;
+            if(hybridHands && isRound && w>=300){
+                // Two slots separated by the 16% high central resting-hands band.
+                rowH=h/2-h*8/100-rowsY;
+                if(rowH>rowsEnd-h/2-h*8/100){rowH=rowsEnd-h/2-h*8/100;}
+                if(rowH>=minRowH){boardPageSize=2;}
+                else{boardPageSize=1;rowH=rowsEnd-h/2-h*8/100;}
+            }
             if(cursor>=rows.size()){cursor=rows.size()>0?rows.size()-1:0;}
             first=(cursor/boardPageSize)*boardPageSize;
             page=(first/boardPageSize)+1;
             pages=(rows.size()+boardPageSize-1)/boardPageSize;
 
             for(var i=first;i<rows.size() && i<first+boardPageSize;i++){
+                if(hybridHands && isRound && w>=300){
+                    y=(boardPageSize==2 && i==first)?rowsY:h/2+h*8/100;
+                }
                 var d=rows[i];
                 var remain=(d["departure"]-now+59)/60;
                 // Keep the existing transport colours and delay/data semantics.
@@ -649,7 +673,7 @@ class SalinaView extends WatchUi.View {
                 marquee(dc,"meta"+(i-first).toString(),bodyX,dataY+bodyH+lineGap,bodyW,metaFont,label,grey,false);
                 var color=stale?grey:(source.equals("JŘ")?white:Graphics.COLOR_GREEN);
                 txt(dc,etaX,etaY,titleFont,eta,color,right);
-                if(i+1<rows.size() && i+1<first+boardPageSize){
+                if(!hybridHands && i+1<rows.size() && i+1<first+boardPageSize){
                     var lineY=y+rowH-1;
                     var lineInset=safeInset(w,h,lineY,1,isRound)+gap;
                     dc.setColor(Graphics.COLOR_DK_GRAY,Graphics.COLOR_TRANSPARENT);
@@ -659,12 +683,12 @@ class SalinaView extends WatchUi.View {
             }
             if(rows.size()==0){
                 var empty=stopId==null?"Vyber zastávku":(onlyFavorites && favoriteRoutes.size()==0?"Ulož oblíbený spoj":"Žádné další odjezdy");
-                responsiveEmpty(dc,w,h,rowsY,rowsEnd,bodyFont,empty,isRound);
+                responsiveEmpty(dc,w,h,(hybridHands && isRound && w>=300)?h/2+h*8/100:rowsY,rowsEnd,bodyFont,empty,isRound);
             }
         }
 
         var footer=message;
-        var footerInset=safeInset(w,h,footerY,metaH,isRound);
+        var footerInset=safeInset(w,h,footerY,metaH+1,isRound)+(isRound?w/50:0);
         var footerW=w-2*footerInset;
         if(footer.equals("")){
             if(mode.equals("stops") || mode.equals("routes")){footer="START vybrat";}
@@ -715,9 +739,10 @@ class SalinaView extends WatchUi.View {
         var titleY=top+detailH+3;
         var rowsY=titleY+titleH+7;
         var footerY=h-37;
-        var heading=mode.equals("board")?(onlyFavorites?"OBLÍBENÉ SPOJE":(transportMask!=15?"FILTROVANÉ ODJEZDY":"ŠALINA BRNO")):"ŠALINA BRNO";
+        if(footerY>h-h/10-detailH){footerY=h-h/10-detailH;}
+        var heading=mode.equals("board")?(onlyFavorites?"OBLÍBENÉ SPOJE":(transportMask!=15?"FILTROVANÉ ODJEZDY":"Šalina Live")):"Šalina Live";
         // SALINALIVE 0.5: touch header
-        if (System.getDeviceSettings().isTouchScreen && (System.getDeviceSettings().screenWidth >= 300 || System.getDeviceSettings().screenShape != System.SCREEN_SHAPE_ROUND) && heading.equals("ŠALINA BRNO")) { heading = "MENU"; }
+        if (System.getDeviceSettings().isTouchScreen && (System.getDeviceSettings().screenWidth >= 300 || System.getDeviceSettings().screenShape != System.SCREEN_SHAPE_ROUND) && heading.equals("Šalina Live")) { heading = "MENU"; }
         txt(dc,center,top,detailFont,fit(dc,heading,detailFont,w-100),red,mid);
         var title=mode.equals("stops")?(repairOldId!=null?"Vyber náhradu":"Zastávky"):(mode.equals("routes")?"Vyber spoj":(stopId==null?"Odjezdy":stopName));
         marquee(dc,"title",34,titleY,w-68,titleFont,title,white,true);
@@ -819,14 +844,14 @@ class SalinaView extends WatchUi.View {
         var footer=message;
         if(footer.equals("")){
             if(mode.equals("stops") || mode.equals("routes")){footer="START vybrat";}
-            else if(fetched>0){footer=(now-fetched>120?"STARÁ DATA · ":"KORDIS JMK · ")+(now-fetched).toString()+"s";}
+            else if(fetched>0){footer=(now-fetched>120?"STARÁ DATA · ":"KORDIS · ")+(now-fetched).toString()+"s";}
             else{footer="START obnovit";}
         }
         if(pages>1){
             var suffix="  "+page.toString()+"/"+pages.toString();
-            if(dc.getTextWidthInPixels(footer+suffix,detailFont)<=w-106){footer+=suffix;}
+            if(dc.getTextWidthInPixels(footer+suffix,detailFont)<=w/2-8){footer+=suffix;}
         }
-        txt(dc,center,footerY,detailFont,fit(dc,footer,detailFont,w-110),grey,mid);
+        txt(dc,center,footerY,detailFont,fit(dc,footer,detailFont,w/2-8),grey,mid);
     }
 }
 

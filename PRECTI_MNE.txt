@@ -1,0 +1,31 @@
+SalinaLive 0.5.1 – responzivní rozložení
+
+JAK NAINSTALOVAT
+1. Rozbal celý tento ZIP do kořenové složky projektu GarminSalina
+   (nebo do jiné složky a použij --project s cestou k projektu).
+2. V terminálu v GarminSalina spusť:
+      py update_layout.py
+3. Ve VS Code spusť Ctrl+F5 a vyber Venu Sq 2, vívoactive 5 nebo Forerunner 165.
+   Pro fyzické hodinky je nutné sestavit nový PRG pro konkrétní model.
+
+Skript kontroluje, že původní zdroj odpovídá zaslanému souboru, a vytvoří zálohu.
+Pouze kontrola: py update_layout.py --check
+
+Ručně lze soubory ze složky salinalive-v051-files zkopírovat do projektu
+(složka source a resources). Nezapomeň zkopírovat i fontové zdroje;
+samotný SalinaView.mc bez nových fontů nezkopiluje.
+
+ZMĚNY
+- Venu Sq 2: menší vlastní bitmapové písmo s českou diakritikou, použitelné
+  boční okraje a až 4 odjezdy na stránku.
+- Kulaté displeje s rozlišením od 300 px: až 3 odjezdy; každý box, číslo
+  linky, čas, oddělovač, název a patička mají bezpečné okraje podle kruhu.
+- Malé kulaté displeje (např. FR955, FR255, Fenix 7) mají dosavadní renderer.
+- Nezměněné oblíbené, data, filtrování, ovládání, URL, manifest a server.
+- Vlastní bitmapový font DejaVu Sans Condensed, licence v přiloženém souboru.
+
+OVĚŘENÍ
+Výpočet rozložení ověřen pro 320×360, 360×360, 390×390, 416×416 a 454×454
+s metrikami přiloženého písma, včetně bezpečných okrajů a kontroly zdrojů.
+Překladač Monkey C a Garmin simulátor zde nejsou dostupné; finální kompilaci
+a vykreslení je nutné ověřit v místním Connect IQ SDK.

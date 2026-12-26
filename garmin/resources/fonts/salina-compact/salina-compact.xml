@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fonts>
+    <font id="SalinaCompact19" filename="salina-19.fnt" antialias="true" />
+    <font id="SalinaCompact23" filename="salina-23.fnt" antialias="true" />
+    <font id="SalinaCompact28" filename="salina-28.fnt" antialias="true" />
+    <font id="SalinaCompact32" filename="salina-32.fnt" antialias="true" />
+</fonts>

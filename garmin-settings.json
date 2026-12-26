@@ -2,7 +2,7 @@
   "settings" : [ {
     "key" : "apiUrl",
     "valueType" : "string",
-    "defaultValue" : "https://program-inch-deutschland-superb.trycloudflare.com",
+    "defaultValue" : "https://salinalive.adjcode.dev",
     "configTitle" : "ApiTitle",
     "configPrompt" : null,
     "configType" : "alphaNumeric",

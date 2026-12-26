@@ -630,7 +630,15 @@ module GlanceRez {
 module Rez {
     module Drawables {
         (:initialized) var LauncherIcon as ResourceId;
+        (:initialized) var SalinaLiveLauncherIcon as ResourceId;
     } // Drawables
+
+    module Fonts {
+        (:initialized) var SalinaCompact19 as ResourceId;
+        (:initialized) var SalinaCompact23 as ResourceId;
+        (:initialized) var SalinaCompact28 as ResourceId;
+        (:initialized) var SalinaCompact32 as ResourceId;
+    } // Fonts
 
     module Strings {
         (:initialized) var ApiTitle as ResourceId;

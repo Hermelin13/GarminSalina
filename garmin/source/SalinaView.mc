@@ -9,6 +9,10 @@ import Toybox.Timer;
 import Toybox.WatchUi;
 
 class SalinaView extends WatchUi.View {
+    // SALINALIVE 0.3.1: stale stop recovery
+    var repairOldId = null;
+    var repairOldName = null;
+    var repairCandidate = false;
     var stopId = null;
     var stopName = "Odjezdy";
     var items = [];
@@ -26,6 +30,10 @@ class SalinaView extends WatchUi.View {
     var message = "Načítám…";
     var cursor = 0;
     var boardPageSize = 3;
+    // Compact fonts are lazy-loaded only by the responsive renderer.
+    var salinaMetaFont = null;
+    var salinaBodyFont = null;
+    var salinaTitleFont = null;
     var fetched = 0;
     var lastTry = 0;
     var busy = false;
@@ -50,8 +58,7 @@ class SalinaView extends WatchUi.View {
             var savedOnly=Application.Storage.getValue("onlyFavorites");
             if(savedOnly instanceof Boolean){onlyFavorites=savedOnly;}
             var old=Application.Storage.getValue("selected");
-            var configured=Application.Properties.getValue("apiUrl");
-            if(configured instanceof String){baseUrl=configured;}
+            baseUrl = "https://salinalive.adjcode.dev";
             while(baseUrl.length()>0 && baseUrl.substring(baseUrl.length()-1,null).equals("/")){baseUrl=baseUrl.substring(0,baseUrl.length()-1);}
             if(!hasUrl()) {message="Nastav HTTPS server";}
             else if(old instanceof Dictionary){chooseStop(old);}
@@ -91,12 +98,14 @@ class SalinaView extends WatchUi.View {
         searchStops(Application.Properties.getValue("defaultStop"));
     }
     function searchStops(term){
-        if(!(term instanceof String) || term.length()==0){return;}
+        if(busy || !(term instanceof String) || term.length()==0){return;}
+        clearStopRepair();
         request("/search",{"q"=>term},"stops");
     }
     function locate(){
         if(busy || locating){return;}
         if(!hasUrl()){message="Nastav HTTPS server";WatchUi.requestUpdate();return;}
+        clearStopRepair();
         locating=true;gpsStart=Time.now().value();message="Hledám GPS venku…";
         try { Position.enableLocationEvents(Position.LOCATION_ONE_SHOT,method(:onPosition)); }
         catch(e){locating=false;message="GPS nedostupná";}
@@ -109,10 +118,79 @@ class SalinaView extends WatchUi.View {
         var p=info.position.toDegrees();request("/nearby",{"lat"=>p[0],"lon"=>p[1]},"stops");
     }
     function chooseStop(s){
-        if(busy){return;}
-        if(s==null || s["id"]==null){return;}
+        if(busy || s==null || s["id"]==null){return;}
+        clearStopRepair();
+        activateStop(s,true);
+    }
+    function activateStop(s,persist){
+        if(busy || s==null || s["id"]==null){return;}
         stopId=s["id"];stopName=s["name"];items=[];fetched=0;mode="board";cursor=0;resetScroll();
-        Application.Storage.setValue("selected",{"id"=>stopId,"name"=>stopName});refresh();
+        if(persist){Application.Storage.setValue("selected",{"id"=>stopId,"name"=>stopName});}
+        refresh();
+    }
+    // A replacement is provisional until the server confirms the new stop ID.
+    function clearStopRepair(){
+        repairOldId=null;repairOldName=null;repairCandidate=false;
+    }
+    function beginStopRepair(){
+        repairOldId=stopId;repairOldName=stopName;repairCandidate=false;
+        stops=[];items=[];fetched=0;mode="stops";cursor=0;resetScroll();
+        Application.Storage.deleteValue("lastGlance");
+        request("/search",{"q"=>repairOldName,"exact"=>"1"},"repair");
+    }
+    function receiveStopRepair(data){
+        if(repairOldId==null){return;}
+        var matches=data["stops"];
+        stops=[];mode="stops";cursor=0;resetScroll();
+        // Never auto-rebind from an old backend's partial-name search.
+        if(data["exact"]!=true || !(matches instanceof Array) || !(data["truncated"] instanceof Boolean)){
+            message="Aktualizuj server";WatchUi.requestUpdate();return;
+        }
+        for(var i=0;i<matches.size();i++){
+            var s=matches[i];
+            if(s instanceof Dictionary && s["id"] instanceof String && s["name"] instanceof String && !s["id"].equals(repairOldId)){
+                stops.add(s);
+            }
+        }
+        if(matches.size()==1 && stops.size()==1 && data["truncated"]==false){
+            selectStopRepair(stops[0]);return;
+        }
+        message=stops.size()==0?"Náhrada nenalezena":(data["truncated"]?"Další zastávky existují":"Vyber náhradu");
+        WatchUi.requestUpdate();
+    }
+    function selectStopRepair(s){
+        if(busy || repairOldId==null || s==null || !(s["id"] instanceof String) || s["id"].equals(repairOldId)){return;}
+        repairCandidate=true;
+        activateStop(s,false);
+    }
+    function rejectStopRepair(){
+        // Keep the original favorite and any other candidates. No recursive repair.
+        stopId=repairOldId;stopName=repairOldName;repairCandidate=false;
+        items=[];fetched=0;mode="stops";cursor=0;resetScroll();
+        message="Náhrada neplatná";WatchUi.requestUpdate();
+    }
+    function commitStopRepair(){
+        if(!repairCandidate || repairOldId==null){return;}
+        var replacement={"id"=>stopId,"name"=>stopName};
+        var hasNew=false;
+        for(var i=0;i<favorites.size();i++){
+            if(favorites[i]["id"].equals(stopId)){hasNew=true;}
+        }
+        var out=[];var changed=false;
+        for(var j=0;j<favorites.size();j++){
+            var f=favorites[j];
+            if(f["id"].equals(repairOldId)){
+                changed=true;
+                if(!hasNew){out.add(replacement);hasNew=true;}
+            }else{out.add(f);}
+        }
+        if(changed){
+            favorites=out;
+            Application.Storage.setValue("favs",favorites);
+        }
+        Application.Storage.setValue("selected",replacement);
+        clearStopRepair();
+        message="Zastávka obnovena";
     }
     function refresh(){
         if(busy || locating){return;}
@@ -129,7 +207,17 @@ class SalinaView extends WatchUi.View {
     }
     function onResponse(code as Number, data as Dictionary or String or Null) as Void {
         busy=false;
-        if(code!=200 || !(data instanceof Dictionary)) {message="Chyba dat ("+code.toString()+")";WatchUi.requestUpdate();return;}
+        if(reqKind.equals("repair") && repairOldId==null){WatchUi.requestUpdate();return;}
+        if(code==404 && reqKind.equals("board") && stopId!=null && stopName instanceof String && stopName.length()>0){
+            if(repairCandidate){rejectStopRepair();}
+            else{beginStopRepair();}
+            return;
+        }
+        if(code!=200 || !(data instanceof Dictionary)) {
+            message=reqKind.equals("repair")?"Obnova nedostupná":("Chyba dat ("+code.toString()+")");
+            WatchUi.requestUpdate();return;
+        }
+        if(reqKind.equals("repair")){receiveStopRepair(data);return;}
         if(reqKind.equals("stops")) {
             var s=data["stops"];
             if(s instanceof Array){stops=s;mode="stops";cursor=0;resetScroll();message=s.size()>0?"":"Žádné zastávky";}
@@ -148,6 +236,7 @@ class SalinaView extends WatchUi.View {
                     if(d instanceof Dictionary && d["line"]!=null && d["direction"]!=null && d["departure"]!=null && d["source"]!=null){items.add(d);}
                 }
                 fetched=data["generated"];message="";
+                if(repairCandidate){commitStopRepair();}
                 var shown=displayRows();
                 if(shown.size()>0){var first=shown[0];Application.Storage.setValue("lastGlance",{"line"=>first["line"],"source"=>sourceLabel(first),"departure"=>first["departure"],"generated"=>fetched,"observed"=>first["observed"]});}
                 else{Application.Storage.deleteValue("lastGlance");}
@@ -193,12 +282,15 @@ class SalinaView extends WatchUi.View {
         resetScroll();WatchUi.requestUpdate();
     }
     function select(){
-        if(mode.equals("stops") && stops.size()>cursor){chooseStop(stops[cursor]);}
+        if(mode.equals("stops") && stops.size()>cursor){
+            if(repairOldId!=null && !repairCandidate){selectStopRepair(stops[cursor]);}
+            else{chooseStop(stops[cursor]);}
+        }
         else if(mode.equals("routes") && routeChoices.size()>cursor){showRouteChoice(routeChoices[cursor]);}
         else if(mode.equals("board")){refresh();}
     }
     function showFavorites(){
-        if(busy){return;}stops=favorites;mode="stops";cursor=0;resetScroll();message=stops.size()==0?"Bez oblíbených":"";WatchUi.requestUpdate();
+        if(busy){return;}clearStopRepair();stops=favorites;mode="stops";cursor=0;resetScroll();message=stops.size()==0?"Bez oblíbených":"";WatchUi.requestUpdate();
     }
     function stopIsFavorite(){
         if(stopId==null){return false;}
@@ -206,7 +298,7 @@ class SalinaView extends WatchUi.View {
         return false;
     }
     function toggleFavorite(){
-        if(stopId==null){return;}
+        if(stopId==null || repairCandidate){return;}
         for(var i=0;i<favorites.size();i++){
             if(favorites[i]["id"].equals(stopId)){favorites.remove(favorites[i]);Application.Storage.setValue("favs",favorites);message="Odebráno z oblíbených";WatchUi.requestUpdate();return;}
         }
@@ -231,6 +323,11 @@ class SalinaView extends WatchUi.View {
         if(mode.equals("board")){refresh();}
     }
     function returnBoard(){
+        if(repairOldId!=null && !repairCandidate){
+            // Cancel recovery without deleting or changing the favorite.
+            clearStopRepair();stopId=null;stopName="Odjezdy";items=[];fetched=0;
+            Application.Storage.deleteValue("selected");
+        }
         if(stopId==null){mode="board";cursor=0;message="Vyhledej zastávku";resetScroll();WatchUi.requestUpdate();return;}
         mode="board";message="";applyFilters();WatchUi.requestUpdate();
     }
@@ -342,7 +439,252 @@ class SalinaView extends WatchUi.View {
         return t+"…";
     }
     function txt(dc,x,y,font,t,color,justify){dc.setColor(color,Graphics.COLOR_TRANSPARENT);dc.drawText(x,y,font,t,justify);}
+    // SALINALIVE 0.5.1: responsive layout for rectangular and large round displays.
+    // Font resources are loaded lazily; existing small round devices use their old renderer.
+    function loadCompactFonts(w){
+        if(salinaBodyFont!=null){return;}
+        try {
+            if(w>=410){
+                salinaMetaFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact23);
+                salinaBodyFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact28);
+                salinaTitleFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact32);
+            }else{
+                salinaMetaFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact19);
+                salinaBodyFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact23);
+                salinaTitleFont=WatchUi.loadResource(Rez.Fonts.SalinaCompact28);
+            }
+        }catch(e){
+            // Still use safe display geometry if font loading fails.
+            salinaMetaFont=Graphics.FONT_XTINY;
+            salinaBodyFont=Graphics.FONT_XTINY;
+            salinaTitleFont=Graphics.FONT_TINY;
+        }
+        if(salinaMetaFont==null || salinaBodyFont==null || salinaTitleFont==null){
+            salinaMetaFont=Graphics.FONT_XTINY;
+            salinaBodyFont=Graphics.FONT_XTINY;
+            salinaTitleFont=Graphics.FONT_TINY;
+        }
+    }
+
+    // Horizontal inset for the complete vertical band [y, y + bandH - 1].
+    // Use the narrowest chord of the circle, not a constant x coordinate.
+    // Integer binary search avoids a floating-point dependency.
+    function safeInset(w,h,y,bandH,isRound){
+        var margin=w/27;
+        if(margin<8){margin=8;}
+        if(!isRound){return margin;}
+        var r=(w<h?w:h)/2-5;
+        var cy=h/2;
+        var d1=y-cy;if(d1<0){d1=-d1;}
+        var d2=y+bandH-1-cy;if(d2<0){d2=-d2;}
+        var dy=d1>d2?d1:d2;
+        if(dy>=r){return w/2;}
+        var target=r*r-dy*dy;
+        var low=0;var high=r;var chord=0;
+        while(low<=high){
+            var m=(low+high)/2;
+            if(m*m<=target){chord=m;low=m+1;}
+            else{high=m-1;}
+        }
+        var inset=w/2-chord+2;
+        return inset>margin?inset:margin;
+    }
+
+    function responsiveEmpty(dc,w,h,top,bottom,font,value,isRound){
+        var fh=dc.getFontHeight(font);
+        var y=top+(bottom-top-fh)/2;
+        var inset=safeInset(w,h,y,fh,isRound);
+        var width=w-2*inset;
+        if(width>0){marquee(dc,"empty",inset,y,width,font,value,Graphics.COLOR_WHITE,true);}
+    }
+
+    function drawResponsive(dc,isRound){
+        var w=dc.getWidth();var h=dc.getHeight();var center=w/2;
+        var now=Time.now().value();animate=false;
+        dc.setColor(Graphics.COLOR_BLACK,Graphics.COLOR_BLACK);dc.clear();
+        var white=Graphics.COLOR_WHITE;var grey=Graphics.COLOR_LT_GRAY;
+        var red=Graphics.COLOR_RED;
+        var mid=Graphics.TEXT_JUSTIFY_CENTER;
+        var left=Graphics.TEXT_JUSTIFY_LEFT;
+        var right=Graphics.TEXT_JUSTIFY_RIGHT;
+
+        loadCompactFonts(w);
+        var metaFont=salinaMetaFont;
+        var bodyFont=salinaBodyFont;
+        var titleFont=salinaTitleFont;
+        var metaH=dc.getFontHeight(metaFont);
+        var bodyH=dc.getFontHeight(bodyFont);
+        var titleH=dc.getFontHeight(titleFont);
+        var gap=w/80;if(gap<3){gap=3;}
+        var top=isRound?h*9/100:10;
+        var titleY=top+metaH+gap;
+        var rowsY=titleY+titleH+2*gap;
+        // The entire footer, including descenders, must be inside the circle.
+        var footerY=h-(isRound?h*11/100:10)-metaH;
+        var rowsEnd=footerY-2*gap;
+        var available=rowsEnd-rowsY;
+
+        var heading=mode.equals("board")?(onlyFavorites?"MENU · OBLÍBENÉ":(transportMask!=15?"MENU · FILTR":"MENU")):"MENU";
+        if(!System.getDeviceSettings().isTouchScreen){
+            heading=mode.equals("board")?(onlyFavorites?"OBLÍBENÉ SPOJE":(transportMask!=15?"FILTROVANÉ ODJEZDY":"ŠALINA BRNO")):"ŠALINA BRNO";
+        }
+        var headingInset=safeInset(w,h,top,metaH,isRound);
+        var headingW=w-2*headingInset;
+        if(headingW>0){txt(dc,center,top,metaFont,fit(dc,heading,metaFont,headingW),red,mid);}
+        var title=mode.equals("stops")?(repairOldId!=null?"Vyber náhradu":"Zastávky"):(mode.equals("routes")?"Vyber spoj":(stopId==null?"Odjezdy":stopName));
+        var titleInset=safeInset(w,h,titleY,titleH,isRound);
+        marquee(dc,"title",titleInset,titleY,w-2*titleInset,titleFont,title,white,true);
+        var dividerY=rowsY-gap;
+        var dividerInset=safeInset(w,h,dividerY,1,isRound)+gap;
+        dc.setColor(Graphics.COLOR_DK_GRAY,Graphics.COLOR_TRANSPARENT);
+        if(dividerInset<w/2){dc.drawLine(dividerInset,dividerY,w-dividerInset-1,dividerY);}
+
+        var first=0;var page=1;var pages=1;
+        var y=rowsY;
+        if(mode.equals("stops") || mode.equals("routes")){
+            var listRows=mode.equals("routes")?routeChoices:stops;
+            var stopH=bodyH+2*gap;
+            var stopPage=available/stopH;
+            if(stopPage<1){stopPage=1;}
+            if(stopPage>4){stopPage=4;}
+            // Stretch the rows within the available area, but never into the footer.
+            stopH=available/stopPage;
+            if(cursor>=listRows.size()){cursor=listRows.size()>0?listRows.size()-1:0;}
+            first=(cursor/stopPage)*stopPage;
+            page=(first/stopPage)+1;
+            pages=(listRows.size()+stopPage-1)/stopPage;
+            for(var i=first;i<listRows.size() && i<first+stopPage;i++){
+                var s=listRows[i];
+                var dist=mode.equals("stops")?s["distance"]:null;
+                var display=mode.equals("routes")?(s["line"]+" · "+s["direction"]+(isFavoriteRoute(s)?" ★":"")):s["name"];
+                if(mode.equals("stops") && repairOldId!=null){display+=" · "+s["id"];}
+                var textY=y+(stopH-bodyH)/2;
+                var inset=safeInset(w,h,textY,bodyH,isRound)+gap;
+                var distanceY=y+(stopH-metaH)/2;
+                var distanceInset=safeInset(w,h,distanceY,metaH,isRound)+gap;
+                var distanceText=dist==null?"":dist.toString()+" m";
+                var distanceW=dist==null?0:dc.getTextWidthInPixels(distanceText,metaFont)+gap;
+                var labelRight=w-inset;
+                if(dist!=null && w-distanceInset-distanceW<labelRight){labelRight=w-distanceInset-distanceW;}
+                var labelW=labelRight-inset;
+                if(i==cursor){
+                    var boxY=y+1;
+                    var boxH=stopH-2;
+                    var boxInset=safeInset(w,h,boxY,boxH,isRound);
+                    // The highlight may be narrower than the text chord; all text
+                    // remains within its own safe band independently.
+                    if(boxH>0 && w-2*boxInset>0){
+                        dc.setColor(Graphics.COLOR_DK_GRAY,Graphics.COLOR_TRANSPARENT);
+                        dc.fillRoundedRectangle(boxInset,boxY,w-2*boxInset,boxH,5);
+                    }
+                    marquee(dc,"selected",inset,textY,labelW,bodyFont,display,white,false);
+                }else if(labelW>0){txt(dc,inset,textY,bodyFont,fit(dc,display,bodyFont,labelW),white,left);}
+                if(dist!=null){txt(dc,w-distanceInset-1,distanceY,metaFont,distanceText,grey,right);}
+                y+=stopH;
+            }
+            if(listRows.size()==0){
+                var emptyList=mode.equals("routes")?"Žádné linky":(repairOldId!=null?(busy?"Hledám zastávku…":"Náhrada nenalezena"):"Žádné zastávky");
+                responsiveEmpty(dc,w,h,rowsY,rowsEnd,bodyFont,emptyList,isRound);
+            }
+        }else{
+            var rows=displayRows();
+            var lineGap=2;
+            var minRowH=bodyH+metaH+lineGap+4;
+            boardPageSize=available/minRowH;
+            if(boardPageSize<1){boardPageSize=1;}
+            var maxRows=isRound?3:4;
+            if(boardPageSize>maxRows){boardPageSize=maxRows;}
+            var rowH=available/boardPageSize;
+            if(cursor>=rows.size()){cursor=rows.size()>0?rows.size()-1:0;}
+            first=(cursor/boardPageSize)*boardPageSize;
+            page=(first/boardPageSize)+1;
+            pages=(rows.size()+boardPageSize-1)/boardPageSize;
+
+            for(var i=first;i<rows.size() && i<first+boardPageSize;i++){
+                var d=rows[i];
+                var remain=(d["departure"]-now+59)/60;
+                // Keep the existing transport colours and delay/data semantics.
+                var badgeColor=Graphics.COLOR_BLUE;
+                if(d["type"]==0 || d["type"]==900){badgeColor=red;}
+                else if(d["type"]==11 || d["type"]==800){badgeColor=Graphics.COLOR_DK_GREEN;}
+                else if(d["type"]==2){badgeColor=Graphics.COLOR_DK_GRAY;}
+
+                var badgeH=bodyH+4;
+                var badgeY=y+(rowH-badgeH)/2;
+                var badgeX=safeInset(w,h,badgeY,badgeH,isRound);
+                var badgeW=w*15/100;
+                var lineWidth=dc.getTextWidthInPixels(d["line"].toString(),bodyFont)+8;
+                if(lineWidth>badgeW){badgeW=lineWidth;}
+                if(badgeW>w/5){badgeW=w/5;}
+
+                var source=sourceLabel(d);
+                var stale=fetched==0 || now-fetched>120 || now<fetched || (d["observed"]!=null && now-d["observed"]>120);
+                var label=stale?"Stará data":(source.equals("JŘ")?"Jízdní řád":(source.equals("ODH")?"Odhad":"Živě"));
+                if(!stale && d["delay"]!=null && d["delay"]>=60){label+=" +"+((d["delay"]+30)/60).toString()+"m";}
+                if(d["platform"]!=null && !d["platform"].equals("")){label+=" · st. "+d["platform"];}
+                var eta=remain<=0?"teď":remain.toString()+"'";
+                var etaY=y+(rowH-titleH)/2;
+                var etaInset=safeInset(w,h,etaY,titleH,isRound);
+                var etaX=w-etaInset-1;
+                var etaW=dc.getTextWidthInPixels(eta,titleFont);
+                var textH=bodyH+metaH+lineGap;
+                var dataY=y+(rowH-textH)/2;
+                var bodyInset=safeInset(w,h,dataY,textH,isRound);
+                var bodyX=badgeX+badgeW+gap;
+                if(bodyX<bodyInset){bodyX=bodyInset;}
+                var bodyRight=etaX-etaW-gap;
+                if(bodyRight>w-bodyInset){bodyRight=w-bodyInset;}
+                var bodyW=bodyRight-bodyX;
+                dc.setColor(badgeColor,Graphics.COLOR_TRANSPARENT);
+                dc.fillRoundedRectangle(badgeX,badgeY,badgeW,badgeH,5);
+                txt(dc,badgeX+badgeW/2,badgeY+(badgeH-bodyH)/2,bodyFont,fit(dc,d["line"],bodyFont,badgeW-4),white,mid);
+                marquee(dc,"dir"+(i-first).toString(),bodyX,dataY,bodyW,bodyFont,d["direction"],white,false);
+                marquee(dc,"meta"+(i-first).toString(),bodyX,dataY+bodyH+lineGap,bodyW,metaFont,label,grey,false);
+                var color=stale?grey:(source.equals("JŘ")?white:Graphics.COLOR_GREEN);
+                txt(dc,etaX,etaY,titleFont,eta,color,right);
+                if(i+1<rows.size() && i+1<first+boardPageSize){
+                    var lineY=y+rowH-1;
+                    var lineInset=safeInset(w,h,lineY,1,isRound)+gap;
+                    dc.setColor(Graphics.COLOR_DK_GRAY,Graphics.COLOR_TRANSPARENT);
+                    if(lineInset<w/2){dc.drawLine(lineInset,lineY,w-lineInset-1,lineY);}
+                }
+                y+=rowH;
+            }
+            if(rows.size()==0){
+                var empty=stopId==null?"Vyber zastávku":(onlyFavorites && favoriteRoutes.size()==0?"Ulož oblíbený spoj":"Žádné další odjezdy");
+                responsiveEmpty(dc,w,h,rowsY,rowsEnd,bodyFont,empty,isRound);
+            }
+        }
+
+        var footer=message;
+        var footerInset=safeInset(w,h,footerY,metaH,isRound);
+        var footerW=w-2*footerInset;
+        if(footer.equals("")){
+            if(mode.equals("stops") || mode.equals("routes")){footer="START vybrat";}
+            else if(fetched>0){
+                var age=now-fetched;
+                if(age<0){age=0;}
+                footer=(age>120?"STARÁ DATA · ":"KORDIS JMK · ")+age.toString()+"s";
+                if(age<=120 && dc.getTextWidthInPixels(footer,metaFont)>footerW){
+                    footer="KORDIS · "+age.toString()+"s";
+                }
+            }else{footer="START obnovit";}
+        }
+        if(pages>1){
+            var suffix="  "+page.toString()+"/"+pages.toString();
+            if(dc.getTextWidthInPixels(footer+suffix,metaFont)<=footerW){footer+=suffix;}
+        }
+        if(footerW>0){marquee(dc,"footer",footerInset,footerY,footerW,metaFont,footer,grey,true);}
+    }
+
     function onUpdate(dc as Dc) as Void {
+        // Preserve the exactly tested rendering on FR955 and other small round MIP devices.
+        var device=System.getDeviceSettings();
+        var isRound=device.screenShape==System.SCREEN_SHAPE_ROUND;
+        if(!isRound || dc.getWidth()>=300){
+            drawResponsive(dc,isRound);
+            return;
+        }
         var w=dc.getWidth();
         var h=dc.getHeight();
         var center=w/2;
@@ -367,8 +709,10 @@ class SalinaView extends WatchUi.View {
         var rowsY=titleY+titleH+7;
         var footerY=h-37;
         var heading=mode.equals("board")?(onlyFavorites?"OBLÍBENÉ SPOJE":(transportMask!=15?"FILTROVANÉ ODJEZDY":"ŠALINA BRNO")):"ŠALINA BRNO";
+        // SALINALIVE 0.5: touch header
+        if (System.getDeviceSettings().isTouchScreen && (System.getDeviceSettings().screenWidth >= 300 || System.getDeviceSettings().screenShape != System.SCREEN_SHAPE_ROUND) && heading.equals("ŠALINA BRNO")) { heading = "MENU"; }
         txt(dc,center,top,detailFont,fit(dc,heading,detailFont,w-100),red,mid);
-        var title=mode.equals("stops")?"Zastávky":(mode.equals("routes")?"Vyber spoj":(stopId==null?"Odjezdy":stopName));
+        var title=mode.equals("stops")?(repairOldId!=null?"Vyber náhradu":"Zastávky"):(mode.equals("routes")?"Vyber spoj":(stopId==null?"Odjezdy":stopName));
         marquee(dc,"title",34,titleY,w-68,titleFont,title,white,true);
         dc.setColor(Graphics.COLOR_DK_GRAY,Graphics.COLOR_TRANSPARENT);
         dc.drawLine(47,rowsY-4,w-47,rowsY-4);
@@ -390,6 +734,8 @@ class SalinaView extends WatchUi.View {
             for(var i=first;i<listRows.size() && i<first+stopPage;i++){
                 var s=listRows[i];var dist=mode.equals("stops")?s["distance"]:null;
                 var display=mode.equals("routes")?(s["line"]+" · "+s["direction"]+(isFavoriteRoute(s)?" ★":"")):s["name"];
+                // Same-name stops remain separate; their IDs distinguish candidates.
+                if(mode.equals("stops") && repairOldId!=null){display+=" · "+s["id"];}
                 if(i==cursor){
                     dc.setColor(Graphics.COLOR_DK_GRAY,Graphics.COLOR_TRANSPARENT);
                     dc.fillRoundedRectangle(31,y,w-62,stopH-4,5);
@@ -402,14 +748,19 @@ class SalinaView extends WatchUi.View {
                 if(dist!=null){txt(dc,w-39,y+4,detailFont,distanceText,grey,right);}
                 y+=stopH;
             }
-            if(listRows.size()==0){txt(dc,center,116,titleFont,mode.equals("routes")?"Žádné linky":"Žádné zastávky",white,mid);}
+            if(listRows.size()==0){
+                var emptyList=mode.equals("routes")?"Žádné linky":(repairOldId!=null?(busy?"Hledám zastávku…":"Náhrada nenalezena"):"Žádné zastávky");
+                txt(dc,center,116,titleFont,fit(dc,emptyList,titleFont,w-55),white,mid);
+            }
         }else{
             var rows=displayRows();
             var minRowH=detailH*2+6;
             if(minRowH<43){minRowH=43;}
             boardPageSize=(footerY-rowsY-5)/minRowH;
             if(boardPageSize<1){boardPageSize=1;}
-            if(boardPageSize>3){boardPageSize=3;}
+            // SALINALIVE 0.5: adaptive board page cap
+            var salinaMaxRows = ((System.getDeviceSettings().screenShape == System.SCREEN_SHAPE_ROUND) ? 3 : 4);
+            if (boardPageSize > salinaMaxRows) { boardPageSize = salinaMaxRows; }
             var rowH=(footerY-rowsY-5)/boardPageSize;
             if(cursor>=rows.size()){cursor=rows.size()>0?rows.size()-1:0;}
             first=(cursor/boardPageSize)*boardPageSize;
@@ -480,6 +831,19 @@ class SalinaDelegate extends WatchUi.BehaviorDelegate {
     function onPreviousPage() as Boolean {view.move(-1);return true;}
     function onMenu() as Boolean {view.menu();return true;}
     function onBack() as Boolean {if(view.mode.equals("routes") || (view.mode.equals("stops") && view.stopId!=null)){view.returnBoard();return true;}return false;}
+
+    // SALINALIVE 0.5: touch menu and selection
+    function onTap(evt as WatchUi.ClickEvent) as Boolean {
+        var device = System.getDeviceSettings();
+        // Keep the tested FR955 / smaller MIP controls unchanged.
+        if (device.screenShape == System.SCREEN_SHAPE_ROUND && device.screenWidth < 300) {
+            return false;
+        }
+        var point = evt.getCoordinates();
+        // Tap the upper area to open menu, otherwise use existing select.
+        if (point[1] < device.screenHeight / 6) { return onMenu(); }
+        return onSelect();
+    }
 }
 class SalinaMenuDelegate extends WatchUi.Menu2InputDelegate {
     var view;

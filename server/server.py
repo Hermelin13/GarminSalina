@@ -265,10 +265,7 @@ class Handler(BaseHTTPRequestHandler):
                     data=board(c,arg('stop_id'),now,LIVE.get(now),mode_mask=mask,favorites=favorites)
                 elif u.path=='/lines':data=route_choices(c,arg('stop_id'),now)
                 elif u.path=='/search':
-                    # exact unicode casefold incl. diacritics; bounded results
-                    import unicodedata
-                    norm=lambda t:''.join(x for x in unicodedata.normalize('NFD',t.casefold()) if not unicodedata.combining(x))
-                    term=norm(arg('q').strip());data={'stops':[{'id':r['id'],'name':r['name']} for r in c.execute('SELECT id,name FROM stops WHERE kind=1 OR parent="" ORDER BY name') if term and term in norm(r['name'])][:12]}
+                    data=search_stop_data(c,arg('q'),arg('exact')=='1')
                 elif u.path=='/health':data={'ok':True,'imported':c.execute('SELECT imported FROM meta').fetchone()[0]}
                 else:return self.reply(404,{'error':'not found'})
             self.reply(200,data)
@@ -277,6 +274,27 @@ class Handler(BaseHTTPRequestHandler):
         except Exception as e:print('Request failed:',type(e).__name__,flush=True);self.reply(503,{'error':'data unavailable'})
     def reply(self,status,data):
         body=json.dumps(data,ensure_ascii=False,separators=(',',':')).encode();self.send_response(status);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(body)));self.end_headers();self.wfile.write(body)
+
+# SALINALIVE 0.3.1: exact stop recovery search
+# Preserve the original partial lookup for regular stop searches. Exact lookup
+# explicitly reports truncation; the watch must not guess among ambiguous stops.
+def search_stop_data(c, query, exact=False):
+    import unicodedata
+    def norm(value):
+        return ''.join(x for x in unicodedata.normalize('NFD',value.casefold()) if not unicodedata.combining(x))
+    term=norm(query.strip())
+    matches=[]
+    if term:
+        for r in c.execute('SELECT id,name FROM stops WHERE kind=1 OR parent="" ORDER BY name,id'):
+            name=norm(r['name'])
+            if (name==term if exact else term in name):
+                matches.append({'id':r['id'],'name':r['name']})
+                if len(matches)==13:
+                    break
+    result={'stops':matches[:12]}
+    if exact:
+        result.update(exact=True,truncated=len(matches)>12)
+    return result
 
 def main():
     p=argparse.ArgumentParser();p.add_argument('--host',default='127.0.0.1');p.add_argument('--port',type=int,default=8080);p.add_argument('--import-only',action='store_true');p.add_argument('--gtfs-file');args=p.parse_args()

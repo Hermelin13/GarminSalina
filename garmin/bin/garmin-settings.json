@@ -2,7 +2,7 @@
   "settings" : [ {
     "key" : "apiUrl",
     "valueType" : "string",
-    "defaultValue" : "http://127.0.0.1:8080",
+    "defaultValue" : "https://salinalive.adjcode.dev",
     "configTitle" : "ApiTitle",
     "configPrompt" : null,
     "configType" : "alphaNumeric",

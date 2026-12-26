@@ -1,81 +1,210 @@
-# Šalina Brno — 0.1 (vývojová verze)
+# SalinaLive
 
-Nativní aplikace Connect IQ (Monkey C) navržená pro Garmin Forerunner 955 / Solar (260 × 260, MIP). Žádná data PID. Aplikace využívá pouze IDS JMK: tramvaje, trolejbusy, autobusy i regionální dopravu, včetně nočních spojů. V projektu jsou zdroje hodinek a samostatná datová služba. Nejde zatím o nainstalovaný produkt ani o vydání v Connect IQ Store.
+**Živé odjezdy z Brna a IDS JMK přímo na hodinkách Garmin.**
+
+SalinaLive je nezávislá aplikace pro Garmin Connect IQ, která zobrazuje nadcházející odjezdy tramvají, autobusů, trolejbusů a vlaků. Umožňuje rychle zjistit, kdy spoj odjíždí, kam jede a ze kterého stanoviště, bez nutnosti vytahovat telefon.
+
+Aktuální vývojová verze: **0.5.1**  
+API: [salinalive.adjcode.dev](https://salinalive.adjcode.dev/health)
+
+> Aplikace je ve fázi vývoje a testování. Dostupnost v Connect IQ Store a webová verze jsou plánované, nikoli již vydané funkce.
+
+## Funkce
+
+- Vyhledávání zastávek podle názvu.
+- Vyhledávání nejbližších zastávek pomocí GPS.
+- Zobrazení odjezdů podle aktuálních dat nebo jízdního řádu.
+- Zobrazení cílové zastávky, čísla linky, zpoždění a stanoviště, pokud jsou dostupné.
+- Ukládání oblíbených zastávek a spojů.
+- Oblíbené spoje pro celou linku nebo pouze konkrétní směr.
+- Filtrování tramvají, autobusů, trolejbusů a vlaků v libovolné kombinaci.
+- Automatické obnovení dat na odjezdové tabuli přibližně každých 30 sekund.
+- Pozvolné rolování dlouhých názvů po dvousekundové pauze.
+- Přizpůsobení rozložení malým kulatým, větším AMOLED a hranatým displejům.
+- Obnova uložené zastávky při změně jejího identifikátoru v datech dopravce.
+
+## Jak číst odjezdy
+
+| Označení | Význam |
+| --- | --- |
+| **Jízdní řád (JŘ)** | Plánovaný odjezd bez aktuálního odhadu. |
+| **Odhad (ODH)** | Odhadovaný čas odjezdu z aktuálních dat. |
+| **Živě (LIVE)** | Čas založený na živých datech. |
+| **+2m** | Zpoždění přibližně dvě minuty. |
+| **st. 6** | Stanoviště číslo 6. |
+| **9'** | Odjezd přibližně za devět minut. |
+| **Stará data** | Data již nemusí odpovídat aktuální situaci. |
+
+Zelený čas odjezdu označuje živý nebo odhadovaný údaj, bílý čas označuje jízdní řád a šedý čas upozorňuje na zastaralá data. Zpoždění se zobrazuje jako doplňující informace; k již zobrazenému odhadu jej nepřičítejte znovu.
+
+Údaje závisí na dostupnosti a kvalitě dat dopravce. Odhad odjezdu není zárukou přesného času příjezdu vozidla.
+
+## Podporované profily zařízení
+
+V dosavadních aktualizacích bylo do konfigurace aplikace přidáno **22 profilů Garmin Connect IQ**. Varianty sdílející profil mohou být v SDK seskupené pod jedním názvem.
+
+| Řada | Modely |
+| --- | --- |
+| Forerunner | 165, 165 Music, 255, 255 Music, 255S, 255S Music, 265, 265S, 955 / Solar, 965 |
+| fēnix | 7, 7 Pro, 7 Pro Solar (bez Wi-Fi), 7S, 7X, 8 Solar 47 mm |
+| Venu | Sq 2, Sq 2 Music, 3, 3S |
+| vívoactive | 5 |
+| epix | Gen 2 |
+
+Forerunner 955 byl vyzkoušen také na fyzických hodinkách. Část ostatních profilů byla testována v simulátoru; nové responzivní rozložení 0.5.1 ještě vyžaduje ověření finálního vykreslení a všech funkcí na jednotlivých modelech.
+
+Přesný seznam aktivních cílů sestavení je v souboru `manifest.xml`.
 
 ## Ovládání
 
-- Otevři Šalina Brno ze seznamu aplikací, případně přidej její Glance mezi přehledy. Glance čte poslední uložený odjezd, po 120 s vyžaduje otevření aplikace.
-- Při prvním otevření se hledá výchozí zastávka (Hlavní nádraží, lze změnit). Potvrď vybranou zastávku START.
-- Podrž UP/MENU pro „Nejbližší GPS“ (hodinky musí získat polohu, nejlépe venku), „Oblíbené“, přidání/odebrání aktuální zastávky, výchozí zastávku a ruční obnovu.
-- UP/DOWN: další položky (4 řádky na obrazovce). START: vybrat zastávku / obnovit. BACK: návrat nebo konec aplikace.
-- Otevřený panel se pokouší obnovovat každých 30 s. Odpočet je přepočítávaný lokálně. Internet zajišťuje Garmin Connect na spárovaném telefonu; při chybě není nová odpověď vydávána za aktuální data.
+### Hodinky s tlačítky
 
-### Jak číst časy
+| Ovládací prvek | Funkce |
+| --- | --- |
+| START / SELECT | Potvrzení volby nebo ruční obnovení odjezdů |
+| UP / DOWN | Pohyb mezi položkami nebo stránkami odjezdů |
+| MENU | Otevření nabídky aplikace |
+| BACK | Návrat na předchozí obrazovku |
 
-| Značka | Význam |
-|---|---|
-| `LIVE` | Přímá předpověď odjezdu z GTFS TripUpdate, pokud ji zdroj dodá. |
-| `ODH` | Odhad podle čerstvé GPS polohy vozidla a jízdního řádu. Není předpovědí dopravce. |
-| `JŘ` | Čas podle jízdního řádu; zpoždění neznámé (ne nutně nula). |
-| `STARÉ` | Poslední data nebo zdrojový čas jsou starší než 120 sekund. Obnov ručně. |
+### Dotykové hodinky
 
-Aktuální kontrolovaný feed KORDIS obsahoval polohy vozidel, nikoliv TripUpdates, proto je v této verzi běžné `JŘ` nebo `ODH`, nikoli automaticky `LIVE`. Odhad je založen na unikátním ID spoje, soupise zastávek, čase vozidla a přibližné poloze na segmentu; pokud je informace nejednoznačná, chybí nebo je stará, aplikace nepředstírá znalost skutečného odjezdu. Možné chyby při výlukách, objížďkách, jiném pořadí zastávek, změně grafikonu a na místech s podobnými trasami. Nenahrazuje oficiální tabule IDS JMK. Zrušení spojů zachycujeme jen pokud je poskytuje TripUpdate; upozornění na výluky jsou plánované, nikoli součást 0.1.
+Na podporovaných větších nebo hranatých dotykových displejích lze klepnutím na horní část obrazovky (MENU) otevřít nabídku. Klepnutí mimo tuto oblast odpovídá potvrzení aktuální volby nebo obnovení tabule. K pohybu lze využít také gesta podporovaná konkrétním zařízením.
 
-## 1. Spusť server
+## Architektura
 
-Server stahuje oficiální jízdní řád při první inicializaci a nejvýše jednou za den. Realtime feed je sdílený v paměti, požadavky na něj nejvýše jednou za 20 s. Nedávná GPS data jsou používána maximálně 90 s; header feedu maximálně 120 s. Automaticky se řeší provozní dny, výjimky a časy nad 24:00. Celá síť zůstává v indexu, žádný seznam linek není natvrdo. Odjezdy řadíme podle předpokládaného času.
+```mermaid
+flowchart LR
+    Garmin["Garmin Connect IQ"] -->|"HTTPS"| Tunnel["Cloudflare Tunnel"]
+    Tunnel --> API["Python API"]
+    API --> DB["Lokální GTFS / SQLite"]
+    API --> Data["Data IDS JMK / KORDIS JMK"]
+```
 
-### Lokální test (Linux / macOS; Python 3.11+)
+Aplikace pro hodinky je napsána v jazyce **Monkey C**. Python server získává a zpracovává dopravní data, klientovi poskytuje kompaktní JSON odpovědi a používá lokální databázi jízdních řádů. Cloudflare Tunnel zpřístupňuje API prostřednictvím HTTPS bez nutnosti vystavovat místní port přímo do internetu.
 
-```sh
+Pro živé odjezdy musí být dostupný server, tunel a internetové připojení hodinek nebo spárovaného telefonu.
+
+## Spuštění ve vývojovém prostředí
+
+### Požadavky
+
+- [Garmin Connect IQ SDK](https://developer.garmin.com/connect-iq/).
+- Visual Studio Code s rozšířením Monkey C.
+- Nainstalované profily hodinek v Connect IQ SDK Manageru.
+- Vlastní vývojářský klíč Garmin.
+- Python 3 a internetové připojení pro server.
+
+### 1. Spuštění serveru
+
+Z kořenové složky repozitáře ve Windows:
+
+```powershell
 cd server
-python3 -m unittest -v
-python3 server.py
+py server.py
 ```
 
-Na Windows může být nutné nainstalovat `tzdata` (`py -m pip install tzdata`) kvůli časovému pásmu Europe/Prague. První import potřebuje internet a asi 100 MB disku. Po spuštění zkus v prohlížeči:
+Na macOS nebo Linuxu lze místo `py` použít `python3`.
 
-- `http://127.0.0.1:8080/health`
-- `http://127.0.0.1:8080/search?q=hlavni+nádraží`
-- `http://127.0.0.1:8080/nearby?lat=49.1901&lon=16.6125` (veřejný bod v centru Brna)
-- `http://127.0.0.1:8080/departures?stop_id=U1146N176`
+Při prvním spuštění si server připraví místní data jízdních řádů. Terminál se serverem musí zůstat spuštěný. Funkčnost lze ověřit na:
 
-Lokální HTTP slouží pouze k testování na PC, nikoli pro Garmin v terénu.
-
-### Trvalé HTTPS nasazení (VPS nebo NAS s Dockerem)
-
-Backend musí být dostupný po internetu přes **HTTPS s platným certifikátem**. Garmin nepoužívá tento lokální soubor přímo. Pro vlastní server se stabilní veřejnou doménou je přibalen Dockerfile, Compose a Caddy; jiná hostingová služba může použít pouze server/Dockerfile za vlastní HTTPS proxy. Vytvoř `.env` s `SALINA_DOMAIN=tvuj.skutecny.domenovy.nazev`, nastav DNS na server, zpřístupni TCP 80/443 po ověření firewallu a spusť `docker compose up -d --build`. Budoucí veřejný backend musí mít limity požadavků a kontrolu provozu (např. na reverzní proxy), dokud je prototyp určen pro osobní užití. Nesdílej interní port 8080 přímo na internetu.
-
-Ověř `https://TVŮJ-SERVER/health`. Na serveru se neukládají souřadnice ani oblíbené zastávky; aplikace posílá polohu jen při výběru GPS. Provozovatel reverse proxy může mít vlastní přístupové logy. Pro zveřejnění ve Store zkontroluj licenční podmínky otevřených dat a zásady ochrany soukromí i Garmin Store policy. Žádné přihlašovací údaje nejsou potřeba k datům KORDIS.
-
-## 2. Sestav pro Forerunner 955
-
-1. Nainstaluj [Garmin Connect IQ SDK Manager](https://developer.garmin.com/connect-iq/sdk/), nejnovější SDK a konkrétní device profile `fr955`. Nastav v SDK Manageru aktivní SDK.
-2. Do projektu v `garmin/` vlož funkční URL z kroku 1: `python3 configure.py https://TVŮJ-SERVER --stop "Hlavní nádraží"` (nebo změň `apiUrl` v `resources/settings/settings.xml`).
-3. Vygeneruj vlastní vývojářský klíč v rozšíření Monkey C ve VS Code (`Monkey C: Generate a Developer Key`), ulož ho mimo projekt a zálohuj. Otevři složku `garmin/` ve VS Code. Sestav pomocí `Monkey C: Build for Device`, vyber `fr955`. Použij simulátor a otestuj GPS i webové požadavky. Při distribuci nepřikládej soukromý klíč.
-4. Případně příkazová řádka:
-
-```sh
-monkeyc -f monkey.jungle -d fr955 -o SalinaBrno.prg -y /cesta/k/developer_key.der -w
+```text
+http://127.0.0.1:8080/health
 ```
 
-5. Připoj vlastní hodinky USB. Zkopíruj skutečně sestavený soubor `SalinaBrno.prg` do složky `GARMIN/APPS`, bezpečně odpoj, ověř aplikaci v hodinkách. V případě problémů použij simulátor a zkontroluj firmware Garmin. Na hodinkách přidej aplikaci/přehled podle dostupné nabídky. Pro vydání do Store je nutný export IQ balíčku a schválení Garminem.
+Pokud se na Windows objeví chyba zamčené databáze, nejprve zkontrolujte, zda neběží druhá instance serveru. Databázi ani původní data bez zálohy nemažte.
 
-## Stav ověření
+### 2. Zpřístupnění API přes Cloudflare Tunnel
 
-- Aktuální oficiální feed GTFS byl stažen a zpracován (72 146 spojů, 10 872 záznamů zastávek a stanovišť).
-- Linka 36 i všechny noční linky N89–N99 jsou v datech. Lokální HTTP test vypsal skutečné odjezdy z Hlavního nádraží, včetně N89, N92 a N95. Realtime header v okamžiku testu byl 6 s starý; u tehdejších zobrazených spojů nebyl spolehlivý realtime odhad, a proto měly všechny značku JŘ. Po opravě formátu ID zastávek (např. U01357Z04 v realtime proti U1357Z4 v GTFS) další čerstvý test získal 18 využitelných GPS odhadů, včetně nočních linek N91, N97, N98 na Hybešově. Všechny značeny ODH, nikoliv LIVE.
-- Devět automatických testů serveru prošlo včetně nočních spojů po půlnoci, výjimek kalendáře, konečné zastávky, správného seskupení stanovišť, simulovaného zrušení, přímé predikce, odhadu, zastaralé GPS a normalizace skutečných ID KORDIS.
-- Monkey C SDK 9.3.1 obecný build proběhl úspěšně; chyběl autorizovaný profil Forerunner 955 v SDK Manageru. Proto zatím nebylo možné sestavit ověřený zařízení-specifický PRG, spustit simulátor 955 ani změřit spotřebu na hodinkách. Neověřený generický PRG není v balíčku.
-- Veřejný HTTPS backend zatím není nasazen. Konečné ověření na reálných hodinkách je nezbytné, zejména připojení k telefonu, získání GPS, české znaky, menu a rozměry Glance.
-- `preview.png` je ilustrace připravovaného rozhraní (demo data), nikoliv screenshot z hodinek nebo živé odjezdy.
+Pro současný vývoj je nastavena tato veřejná adresa:
 
-## Zdroje a atribuce
+```text
+https://salinalive.adjcode.dev
+```
 
-Data: **Statutární město Brno, KORDIS JMK — data.brno.cz**.
-- https://www.arcgis.com/home/item.html?id=379d2e9a7907460c8ca7fda1f3e84328
-- https://kordis-jmk.cz/gtfs/gtfs.zip
-- https://kordis-jmk.cz/gtfs/gtfsReal.dat
-- https://developer.garmin.com/connect-iq/compatible-devices
+V konfiguraci publikované aplikace tunelu je potřeba nasměrovat požadavky na místní HTTP server:
 
-Projekt je samostatný prototyp, není oficiální aplikací KORDIS ani Garmin. Žádná grafika, ikony ani kód existující aplikace Odjezdy nebyly použity.
+| Nastavení | Hodnota |
+| --- | --- |
+| Hostname | `salinalive.adjcode.dev` |
+| Service URL | `http://127.0.0.1:8080` |
+
+Veřejná adresa používá HTTPS, zatímco spojení tunelu s místním Python serverem používá HTTP.
+
+Po spuštění serveru i tunelu ověřte dostupnost:
+
+```powershell
+curl.exe -i https://salinalive.adjcode.dev/health
+```
+
+Pokud server běží na domácím počítači, vypnutí počítače nebo zastavení serveru způsobí nedostupnost živých dat.
+
+### 3. Sestavení aplikace pro Garmin
+
+1. Otevřete složku projektu obsahující `manifest.xml` a `monkey.jungle` ve VS Code.
+2. Vyberte nainstalovaný Connect IQ SDK a nastavte vlastní vývojářský klíč.
+3. Pro kontrolu v simulátoru stiskněte **Ctrl + F5**.
+4. Vyberte cílový model hodinek.
+5. Otestujte načtení dat, výběr zastávky, oblíbené, filtry, rolování a ovládání.
+
+Při sestavení pro fyzické hodinky je nutné vytvořit soubor `.prg` pro konkrétní model a zkopírovat jej do složky `GARMIN/APPS` zařízení. Po změně zdrojového kódu je potřeba sestavit nový soubor.
+
+## API
+
+| Endpoint | Účel |
+| --- | --- |
+| `GET /health` | Kontrola dostupnosti serveru |
+| `GET /search?q=...` | Vyhledání zastávek podle názvu |
+| `GET /nearby?lat=...&lon=...` | Vyhledání zastávek podle polohy |
+| `GET /departures?stop_id=...&mode_mask=15` | Nadcházející odjezdy ze zastávky |
+| `GET /lines?stop_id=...` | Dostupné linky a směry na zastávce |
+
+Parametr `mode_mask` je bitová maska druhů dopravy: tramvaj = 1, vlak = 2, autobus = 4, trolejbus = 8. Hodnota 15 zahrnuje všechny čtyři druhy dopravy.
+
+Při změně identifikátorů zastávek aplikace používá přesné vyhledávání názvu (`exact=1`) a novou zastávku uloží až po ověření platnosti. Nejednoznačné náhrady musí uživatel potvrdit.
+
+## Struktura projektu
+
+```text
+GarminSalina/
+├── manifest.xml         # Aplikace, oprávnění a cílové modely
+├── monkey.jungle        # Konfigurace sestavení
+├── source/              # Zdrojový kód Monkey C
+│   └── SalinaView.mc
+├── resources/           # Grafické a textové zdroje, nastavení
+│   ├── drawables/       # Logo a ikony
+│   └── fonts/           # Kompaktní bitmapové fonty
+├── server/
+│   ├── server.py        # Python API
+│   └── data/            # Lokální data (nevkládají se do Gitu)
+├── .gitignore
+└── README.md
+```
+
+Vývojářský klíč, přístupové údaje Cloudflare, lokální databáze a vygenerované soubory `.prg` nebo `.iq` nepatří do veřejného repozitáře.
+
+## Plán dalšího vývoje
+
+- [x] Odjezdy v reálném čase a podle jízdního řádu.
+- [x] Oblíbené zastávky a oblíbené spoje.
+- [x] Filtry podle druhu dopravy.
+- [x] GPS vyhledávání zastávek.
+- [x] Logo SalinaLive.
+- [x] Responzivní rozložení pro hranaté a velké kulaté displeje.
+- [ ] Dokončení testování všech současných profilů.
+- [ ] Rozšíření podpory o další modely Garmin.
+- [ ] Stabilní dlouhodobý provoz API.
+- [ ] Vydání v Garmin Connect IQ Store.
+- [ ] Propagační web a webová verze SalinaLive s GPS, filtry a oblíbenými.
+
+## Zdroje dat a poděkování
+
+- [KORDIS JMK / IDS JMK](https://www.idsjmk.cz/) – dopravní data a jízdní řády v Jihomoravském kraji.
+- [data.brno.cz](https://data.brno.cz/) – otevřená data města Brna.
+- [Garmin Connect IQ](https://developer.garmin.com/connect-iq/) – vývojářská platforma.
+- **DejaVu Sans Condensed** – zdroj kompaktních bitmapových písem; licence je přiložena v souboru `LICENCE-FONT-DejaVu.txt`.
+
+SalinaLive je nezávislý projekt. Není oficiální aplikací společnosti Garmin, KORDIS JMK ani dopravních podniků. Dostupnost dat a přesnost odjezdů závisí na zdrojových službách.
+
+---
+
+**SalinaLive – Brno a IDS JMK na zápěstí.**

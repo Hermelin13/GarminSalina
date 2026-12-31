@@ -123,12 +123,13 @@
     $("board-note").className="board-note "+tone;if($("board-status").textContent!==msg)$("board-status").textContent=msg;if($("board-age").textContent!==age)$("board-age").textContent=age;
   }
   function renderBoard(){
-    const root=$("departures"), rows=currentRows(),now=Date.now()/1000, old=!generated||now-generated>120||now<generated-30||!!boardError;
+    const root=$("departures"), rows=currentRows(),now=Date.now()/1000, old=!generated||now-generated>120||now<generated-30||!!boardError||navigator.onLine===false;
     root.replaceChildren(...rows.map(d=>renderRow(d,now,old)));
     $("empty").hidden=rows.length>0;
     const age=generated?"Před "+ageOf(generated)+" s":"";
     if(!stop){boardState("","Vyber zastávku");$("empty-title").textContent="Najdi svou zastávku";$("empty-text").textContent="Tady se zobrazí nejbližší odjezdy.";return;}
-    if(boardError){boardState("bad",boardError+" "+(rows.length?"Zobrazuji poslední data.":""),age);$("empty-title").textContent="Odjezdy nejsou dostupné";$("empty-text").textContent="Zkus obnovit tabuli nebo vybrat zastávku znovu.";}
+    if(navigator.onLine===false){boardState("warn","Bez internetu. "+(rows.length?"Zobrazuji poslední data.":"Odjezdy nejsou dostupné."),age);$("empty-title").textContent="Bez připojení";$("empty-text").textContent="Oblíbené zastávky zůstávají uložené. Pro odjezdy se připoj k internetu.";}
+    else if(boardError){boardState("bad",boardError+" "+(rows.length?"Zobrazuji poslední data.":""),age);$("empty-title").textContent="Odjezdy nejsou dostupné";$("empty-text").textContent="Zkus obnovit tabuli nebo vybrat zastávku znovu.";}
     else if(boardBusy){boardState("",generated?"Obnovuji odjezdy…":"Načítám odjezdy…",age);$("empty-title").textContent="Načítám odjezdy";$("empty-text").textContent="Počkej na odpověď serveru.";}
     else if(generated&&old){boardState("warn","Data jsou starší než 2 minuty nebo mají neplatný čas.",age);$("empty-title").textContent="Žádné platné odjezdy";$("empty-text").textContent="Čekám na novější data.";}
     else if(generated){boardState("good","Data načtena • "+rows.length+" odjezdů",age);$("empty-title").textContent="Žádné další odjezdy";$("empty-text").textContent=$("line-filter").value.trim()?"Zkus vymazat filtr linky nebo změnit typ dopravy.":"Pro vybranou zastávku a dopravu nyní nejsou další odjezdy.";}
@@ -198,6 +199,8 @@
     $("next-refresh").textContent=boardBusy?"Načítám…":(nextRefresh&&stop?"Obnovím za "+Math.max(0,Math.ceil((nextRefresh-now)/1000))+" s":"Automaticky každých 30 s");
   }
   document.addEventListener("visibilitychange",()=>{if(!document.hidden&&stop&&!boardBusy&&nextRefresh&&Date.now()>=nextRefresh)refresh();});
+  window.addEventListener("offline",renderBoard);
+  window.addEventListener("online",()=>{if(stop)refresh();else if($("search").value.trim())findStops($("search").value.trim());});
   syncFilters();renderFavorites();syncFavoriteButton();renderBoard();tick();setInterval(tick,1000);
   if(stop){$("station-title").textContent=stop.name;$("search").value=stop.name;$("refresh").disabled=false;refresh();}
   else{$("search").value="Hlavní nádraží";findStops("Hlavní nádraží",true);}

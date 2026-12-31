@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Šalina Live",
+  "short_name": "Šalina Live",
+  "description": "Živé odjezdy tramvají, autobusů, trolejbusů a vlaků v Brně a IDS JMK.",
+  "lang": "cs",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101215",
+  "theme_color": "#101215",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "/salina-web/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/salina-web/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/salina-web/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}

@@ -11,6 +11,13 @@ ROUTES = {
     "/salina-web/app.js": ("app.js", "text/javascript; charset=utf-8"),
     "/salina-web/logo.png": ("logo.png", "image/png"),
     "/favicon.ico": ("logo.png", "image/png"),
+    "/manifest.webmanifest": ("manifest.webmanifest", "application/manifest+json; charset=utf-8"),
+    "/sw.js": ("sw.js", "text/javascript; charset=utf-8"),
+    "/salina-web/pwa.js": ("pwa.js", "text/javascript; charset=utf-8"),
+    "/salina-web/icon-192.png": ("icon-192.png", "image/png"),
+    "/salina-web/icon-512.png": ("icon-512.png", "image/png"),
+    "/salina-web/icon-maskable-512.png": ("icon-maskable-512.png", "image/png"),
+    "/salina-web/apple-touch-icon.png": ("apple-touch-icon.png", "image/png"),
 }
 
 def serve_web(handler):
@@ -31,11 +38,15 @@ def serve_web(handler):
     handler.send_response(200)
     handler.send_header("Content-Type", mime)
     handler.send_header("Content-Length", str(len(body)))
-    handler.send_header("Cache-Control", "no-cache" if name != "logo.png" else "public, max-age=3600")
+    if name == "sw.js":
+        handler.send_header("Cache-Control", "no-store")
+        handler.send_header("Service-Worker-Allowed", "/")
+    else:
+        handler.send_header("Cache-Control", "public, max-age=3600" if mime == "image/png" else "no-cache")
     handler.send_header("X-Content-Type-Options", "nosniff")
     handler.send_header("Referrer-Policy", "no-referrer")
     handler.send_header("Permissions-Policy", "geolocation=(self)")
-    handler.send_header("Content-Security-Policy", "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
+    handler.send_header("Content-Security-Policy", "default-src 'self'; script-src 'self'; worker-src 'self'; manifest-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'")
     handler.end_headers()
     try:
         handler.wfile.write(body)

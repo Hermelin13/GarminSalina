@@ -7,8 +7,14 @@
   <meta name="description" content="Aktuální odjezdy tramvají, autobusů, trolejbusů a vlaků v Brně a IDS JMK. Šalina Live pro web a hodinky Garmin.">
   <title>Šalina Live – odjezdy Brno a IDS JMK</title>
   <link rel="icon" href="/salina-web/logo.png" type="image/png">
-  <link rel="stylesheet" href="/salina-web/style.css">
-  <script defer src="/salina-web/app.js"></script>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/salina-web/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Šalina Live">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="/salina-web/style.css?v=1.1.0">
+  <script defer src="/salina-web/app.js?v=1.1.0"></script>
+  <script defer src="/salina-web/pwa.js?v=1.1.0"></script>
 </head>
 <body>
 <header class="topbar">
@@ -16,8 +22,10 @@
     <a class="brand" href="/" aria-label="Šalina Live – úvod"><img src="/salina-web/logo.png" width="44" height="44" alt=""><span>Šalina<span class="brand-live"> Live</span><small>BRNO &amp; IDS JMK</small></span></a>
     <nav aria-label="Hlavní navigace"><a class="active" href="#odjezdy">Odjezdy</a><a href="#garmin">Pro Garmin</a></nav>
     <div class="top-status"><span class="status-dot" id="health-dot"></span><span id="health-text">Připojuji…</span></div>
+    <button class="install-app" type="button" id="install-app" hidden aria-label="Nainstalovat aplikaci Šalina Live"><span aria-hidden="true">↓</span> Instalovat</button>
   </div>
 </header>
+<div id="offline-banner" class="offline-banner" role="status" hidden>Bez připojení. Živé odjezdy nejsou dostupné.</div>
 <main id="odjezdy" class="page">
   <div class="intro">
     <div><h1>Kam to dnes <em>jede?</em></h1><p>Aktuální odjezdy z Brna a celé IDS JMK. Vyber zastávku a vyraz.</p></div>
@@ -87,5 +95,10 @@
   </section>
   <footer class="footer"><div><strong>Šalina Live</strong><span>Nezávislý projekt pro Brno a IDS JMK.</span></div><div>Zdroj dat: <a href="https://www.idsjmk.cz/" rel="noopener noreferrer" target="_blank">KORDIS JMK</a> · <a href="https://data.brno.cz/" rel="noopener noreferrer" target="_blank">data.brno.cz</a><br><span>Časy jsou informativní, dopravce je může změnit.</span></div></footer>
 </main>
+<dialog id="install-dialog" class="install-dialog" aria-labelledby="install-title">
+  <div class="install-head"><img src="/salina-web/icon-192.png" width="48" height="48" alt=""><div><h2 id="install-title">Šalina Live na ploše</h2><p>Otevři odjezdy jedním klepnutím.</p></div></div>
+  <div id="install-instructions" class="install-instructions"></div>
+  <button type="button" id="install-close" class="install-close">Rozumím</button>
+</dialog>
 </body>
 </html>

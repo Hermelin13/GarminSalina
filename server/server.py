@@ -242,6 +242,10 @@ def connection():
 class Handler(BaseHTTPRequestHandler):
     def log_message(self,*a):pass # no logging of location or IP
     def do_GET(self):
+        # SALINALIVE WEB 1.0: serve web UI before existing API
+        from salina_web import serve_web as _salinalive_serve_web
+        if _salinalive_serve_web(self):
+            return
         u=urllib.parse.urlsplit(self.path);q=urllib.parse.parse_qs(u.query);now=int(time.time())
         def arg(k,default=''):return q.get(k,[default])[0]
         try:
